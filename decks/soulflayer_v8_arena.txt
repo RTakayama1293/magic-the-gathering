@@ -7,7 +7,7 @@ Deck
 2 Atraxa, Grand Unifier
 2 Grisly Salvage
 2 Something Worth Saving
-2 Wistfulness
+2 Qarsi Revenant
 2 Dina's Guidance
 3 Otherworldly Gaze
 3 Bitter Triumph
@@ -32,4 +32,4 @@ Sideboard
 2 Graveyard Trespasser
 2 Sheoldred, the Apocalypse
 1 Abrupt Decay
-2 Test of Courage
+2 Wistfulness

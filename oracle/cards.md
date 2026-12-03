@@ -1,6 +1,6 @@
 # カードテキスト一覧
 
-`tools/fetch_oracle.py` が Scryfall から 2026-11-26 に取得した。手で編集しない（次の実行で上書きされる）。
+`tools/fetch_oracle.py` が Scryfall から 2026-12-03 に取得した。手で編集しない（次の実行で上書きされる）。
 日本語名が空欄のカードは日本語版の印刷が無い。カード名を書くときは英語名だけを使う。
 
 ## 口達者な一年生、アビゲール（Abigale, Eloquent First-Year）
@@ -46,7 +46,7 @@ Target creature blocks this turn if able. You may have it gain reach until end o
 Learn. (You may reveal a Lesson card you own from outside the game and put it into your hand, or discard a card to draw a card.)
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/stx/91/academic-dispute
+Pioneer: banned / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/stx/91/academic-dispute
 
 ## 霊気の疾風（Aether Gust）
 
@@ -208,7 +208,7 @@ When this creature enters, earthbend 1. (Target land you control becomes a 0/0 c
 Whenever you tap a creature for mana, add an additional {G}.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-10　https://scryfall.com/card/tla/167/badgermole-cub
+Pioneer: banned / Arena収録: yes　出どころ: list:meta_2026-10　https://scryfall.com/card/tla/167/badgermole-cub
 
 ## 欄干のスパイ（Balustrade Spy）
 
@@ -1958,7 +1958,7 @@ Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryf
 Target creature gets +2/+0 until end of turn. Create a Monster Role token attached to it. (If you control another Role on it, put that one into the graveyard. Enchanted creature gets +1/+1 and has trample.)
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/woe/142/monstrous-rage
+Pioneer: banned / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/woe/142/monstrous-rage
 
 ## 忍耐の記念碑（Monument to Endurance）
 
@@ -2336,7 +2336,7 @@ Flying, deathtouch, lifelink
 Renew — {2}{B}, Exile this card from your graveyard: Put a flying counter, a deathtouch counter, and a lifelink counter on target creature. Activate only as a sorcery.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/tdm/86/qarsi-revenant
+Pioneer: legal / Arena収録: yes　出どころ: deck:soulflayer_v8;list:soulflayer_v8_pool　https://scryfall.com/card/tdm/86/qarsi-revenant
 
 ## 沼地の晩餐会（Quag Feast）
 
@@ -3076,7 +3076,7 @@ Choose one —
 • Obliterate the Transwarp Network — Destroy target artifact or enchantment with mana value 3 or less.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: deck:soulflayer_v8;list:soulflayer_v8_pool　https://scryfall.com/card/trk/220/test-of-courage
+Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/trk/220/test-of-courage
 
 ## 夜明けのアルカイック（The Dawning Archaic）
 
