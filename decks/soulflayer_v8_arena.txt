@@ -5,6 +5,7 @@ Deck
 3 Samut, Voice of Dissent
 2 Bringer of the Last Gift
 2 Atraxa, Grand Unifier
+1 Zetalpa, Primal Dawn
 2 Grisly Salvage
 2 Something Worth Saving
 2 Qarsi Revenant
@@ -15,7 +16,6 @@ Deck
 2 Collective Brutality
 4 Watery Grave
 3 Overgrown Tomb
-1 Breeding Pool
 2 Darkslick Shores
 3 Blooming Marsh
 2 Botanical Sanctum

@@ -74,7 +74,7 @@ This creature can block only creatures with flying.
 //
 Petty Theft: Return target nonland permanent an opponent controls to its owner's hand.",legal,yes,SOC,2026-04-24,list:izzet_phoenix;list:opponents,https://scryfall.com/card/soc/190/brazen-borrower-petty-theft,2026-12-03
 Breeding Pool,繁殖池,,,0.0,Land — Forest Island,,"({T}: Add {G} or {U}.)
-As this land enters, you may pay 2 life. If you don't, it enters tapped.",legal,yes,TRK,2026-11-13,deck:soulflayer_v8;list:soulflayer_v8,https://scryfall.com/card/trk/279/breeding-pool,2026-12-03
+As this land enters, you may pay 2 life. If you don't, it enters tapped.",legal,yes,TRK,2026-11-13,list:soulflayer_v8,https://scryfall.com/card/trk/279/breeding-pool,2026-12-03
 Bringer of the Last Gift,最後の贈り物の運び手,,{6}{B}{B},8.0,Creature — Vampire Demon,6/6,"Flying
 When this creature enters, if you cast it, each player sacrifices all other creatures they control. Then each player returns all creature cards from their graveyard that weren't put there this way to the battlefield.",legal,yes,LCI,2023-11-17,deck:soulflayer_v8;list:soulflayer_v8,https://scryfall.com/card/lci/94/bringer-of-the-last-gift,2026-12-03
 Burst Lightning,噴出の稲妻,,{R},1.0,Instant,,"Kicker {4} (You may pay an additional {4} as you cast this spell.)
@@ -746,5 +746,5 @@ Cycling {3} ({3}, Discard this card: Draw a card.)",legal,yes,SNC,2022-04-29,dec
 When Yuriko enters, choose one —
 • Target creature gets -X/-0 until end of turn, where X is the number of cards in your graveyard.
 • Surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)",legal,yes,FRA,2026-10-02,list:soulflayer_v8_pool,https://scryfall.com/card/fra/226/yuriko-hope-from-the-shadows,2026-12-03
-"Zetalpa, Primal Dawn",原初の夜明け、ゼタルパ,,{6}{W}{W},8.0,Legendary Creature — Elder Dinosaur,4/8,"Flying, double strike, vigilance, trample, indestructible",legal,yes,TDC,2025-04-11,list:soulflayer_v8_pool,https://scryfall.com/card/tdc/142/zetalpa-primal-dawn,2026-12-03
+"Zetalpa, Primal Dawn",原初の夜明け、ゼタルパ,,{6}{W}{W},8.0,Legendary Creature — Elder Dinosaur,4/8,"Flying, double strike, vigilance, trample, indestructible",legal,yes,TDC,2025-04-11,deck:soulflayer_v8;list:soulflayer_v8_pool,https://scryfall.com/card/tdc/142/zetalpa-primal-dawn,2026-12-03
 Zombify,ゾンビ化,,{3}{B},4.0,Sorcery,,Return target creature card from your graveyard to the battlefield.,legal,yes,FDN,2024-11-15,list:soulflayer_v8_pool,https://scryfall.com/card/fdn/187/zombify,2026-12-03

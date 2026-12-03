@@ -383,7 +383,7 @@ Pioneer: legal / Arena収録: yes　出どころ: list:izzet_phoenix;list:oppone
 As this land enters, you may pay 2 life. If you don't, it enters tapped.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: deck:soulflayer_v8;list:soulflayer_v8　https://scryfall.com/card/trk/279/breeding-pool
+Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8　https://scryfall.com/card/trk/279/breeding-pool
 
 ## 最後の贈り物の運び手（Bringer of the Last Gift）
 
@@ -3620,7 +3620,7 @@ Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　http
 Flying, double strike, vigilance, trample, indestructible
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/tdc/142/zetalpa-primal-dawn
+Pioneer: legal / Arena収録: yes　出どころ: deck:soulflayer_v8;list:soulflayer_v8_pool　https://scryfall.com/card/tdc/142/zetalpa-primal-dawn
 
 ## ゾンビ化（Zombify）
 
