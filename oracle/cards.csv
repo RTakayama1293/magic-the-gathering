@@ -13,6 +13,7 @@ Ainok Wayfarer,アイノクの旅人,,{1}{G},2.0,Creature — Dog Scout,1/1,"Whe
 "Alpharael, Dreaming Acolyte",夢追いの侍祭、アルファラエル,,{1}{U}{B},3.0,Legendary Creature — Human Cleric,2/3,"When Alpharael enters, draw two cards. Then discard two cards unless you discard an artifact card.
 During your turn, Alpharael has deathtouch.",legal,yes,EOE,2025-08-01,list:soulflayer_v8_pool,https://scryfall.com/card/eoe/212/alpharael-dreaming-acolyte,2026-12-03
 Annul,無効,,{U},1.0,Instant,,Counter target artifact or enchantment spell.,legal,yes,EOE,2025-08-01,list:soulflayer_v6,https://scryfall.com/card/eoe/46/annul,2026-12-03
+Anthropological Mission,文化人類学的任務,,{2}{U},3.0,Enchantment,,"Whenever you cast a noncreature spell, put a quest counter on this enchantment. Draw a card. Then discard a card unless this enchantment has three or more quest counters on it.",legal,yes,TRK,2026-11-13,list:opponents,https://scryfall.com/card/trk/46/anthropological-mission,2026-12-03
 Archfiend of the Dross,ドロスの魔神,,{2}{B}{B},4.0,Creature — Phyrexian Demon,6/6,"Flying
 This creature enters with four oil counters on it.
 At the beginning of your upkeep, remove an oil counter from this creature. Then if it has no oil counters on it, you lose the game.

@@ -89,6 +89,16 @@ Counter target artifact or enchantment spell.
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v6　https://scryfall.com/card/eoe/46/annul
 
+## 文化人類学的任務（Anthropological Mission）
+
+{2}{U}　Enchantment
+
+```
+Whenever you cast a noncreature spell, put a quest counter on this enchantment. Draw a card. Then discard a card unless this enchantment has three or more quest counters on it.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/trk/46/anthropological-mission
+
 ## ドロスの魔神（Archfiend of the Dross）
 
 {2}{B}{B}　Creature — Phyrexian Demon　6/6
