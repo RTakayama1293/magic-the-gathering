@@ -58,9 +58,9 @@ Claudeの戦略の価値判断（どのカードが強い・弱い、どの対�
 
 ## 情報の鮮度
 
-- メタ情報が要る質問では、`meta/` の最新ファイルを読んだうえでWeb検索してから答える。`meta/2026-10_metagame.md` は2026-10-31時点
+- メタ情報が要る質問では、`meta/` の最新ファイルを読んだうえでWeb検索してから答える。`meta/2026-12_metagame.md` は2026-12-04時点
 - 次のどれかが起きたら、`.claude/skills/meta-update/SKILL.md` の手順でメタを調べ直し、`meta/<年>-<月>_metagame.md` を新しく作る: 禁止改定の発表、新セットの発売、前回の調査から1か月以上たったとき、ユーザーがメタを聞いたとき
-- 次の禁止改定の発表は2026-11-30
+- 次の禁止改定の発表は2027年の初め（2026-12-04時点で日付は未発表）
 - デッキのカードが禁止されていないかは、`python3 tools/fetch_oracle.py` の出力（「注意: デッキのカードがパイオニアで banned」）で確かめる
 
 ## ファイルの場所
@@ -81,7 +81,8 @@ Claudeの戦略の価値判断（どのカードが強い・弱い、どの対�
 | 墓地戦略の汎用フレームワーク | `guides/soulflayer_graveyard_strategy_framework.md` |
 | 想起スキャム軸の分析 | `guides/scam_axis_analysis.md` |
 | パイオニア全体のTier・アーキタイプ・禁止履歴 | `meta/pioneer_knowledge_base.md`（2026-02時点。禁止履歴はその後コーリ鋼の短刀が追加された） |
-| 最新のメタゲーム | `meta/2026-10_metagame.md` |
+| 最新のメタゲーム | `meta/2026-12_metagame.md`（2026-11-30の禁止改定の後） |
+| 2026年10月のメタゲーム | `meta/2026-10_metagame.md` |
 | 2026年2月のメタゲーム分析 | `meta/2026-02_metagame.md` |
 | カードテキストと日本語名 | `oracle/cards.csv`（機械用）、`oracle/cards.md`（人が読む版） |
 | カードテキストを取得する対象のリスト | `oracle/lists/*.txt`（デッキの75枚は `decks/*.md` から自動で拾う） |

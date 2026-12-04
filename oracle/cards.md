@@ -1,7 +1,17 @@
 # カードテキスト一覧
 
-`tools/fetch_oracle.py` が Scryfall から 2026-12-03 に取得した。手で編集しない（次の実行で上書きされる）。
+`tools/fetch_oracle.py` が Scryfall から 2026-12-04 に取得した。手で編集しない（次の実行で上書きされる）。
 日本語名が空欄のカードは日本語版の印刷が無い。カード名を書くときは英語名だけを使う。
+
+## 愛着を捨てる（Abandon Attachments）
+
+{1}{U/R}　Instant — Lesson
+
+```
+You may discard a card. If you do, draw two cards.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/tla/205/abandon-attachments
 
 ## 口達者な一年生、アビゲール（Abigale, Eloquent First-Year）
 
@@ -46,7 +56,17 @@ Target creature blocks this turn if able. You may have it gain reach until end o
 Learn. (You may reveal a Lesson card you own from outside the game and put it into your hand, or discard a card to draw a card.)
 ```
 
-Pioneer: banned / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/stx/91/academic-dispute
+Pioneer: banned / Arena収録: yes　出どころ: list:meta_2026-12;list:opponents　https://scryfall.com/card/stx/91/academic-dispute
+
+## 積み重ねられた叡智（Accumulate Wisdom）
+
+{1}{U}　Instant — Lesson
+
+```
+Look at the top three cards of your library. Put one of those cards into your hand and the rest on the bottom of your library in any order. Put each of those cards into your hand instead if there are three or more Lesson cards in your graveyard.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/tla/44/accumulate-wisdom
 
 ## 霊気の疾風（Aether Gust）
 
@@ -78,6 +98,17 @@ During your turn, Alpharael has deathtouch.
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/eoe/212/alpharael-dreaming-acolyte
+
+## アマリア・べナヴィデス・アギーレ（Amalia Benavides Aguirre）
+
+{W}{B}　Legendary Creature — Vampire Scout　2/2
+
+```
+Ward—Pay 3 life.
+Whenever you gain life, Amalia Benavides Aguirre explores. Then destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/lci/221/amalia-benavides-aguirre
 
 ## 無効（Annul）
 
@@ -170,7 +201,7 @@ Spells and abilities your opponents control can't cause their controller to sear
 −1: Target player mills four cards. Then exile each opponent's graveyard.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;list:soulflayer_v6　https://scryfall.com/card/war/228/ashiok-dream-render
+Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;list:meta_2026-12;list:soulflayer_v6　https://scryfall.com/card/war/228/ashiok-dream-render
 
 ## 再点火、アシュリング // 凍炎縛り、アシュリング（Ashling, Rekindled // Ashling, Rimebound）
 
@@ -218,7 +249,7 @@ When this creature enters, earthbend 1. (Target land you control becomes a 0/0 c
 Whenever you tap a creature for mana, add an additional {G}.
 ```
 
-Pioneer: banned / Arena収録: yes　出どころ: list:meta_2026-10　https://scryfall.com/card/tla/167/badgermole-cub
+Pioneer: banned / Arena収録: yes　出どころ: list:meta_2026-10;list:meta_2026-12　https://scryfall.com/card/tla/167/badgermole-cub
 
 ## 欄干のスパイ（Balustrade Spy）
 
@@ -496,6 +527,16 @@ Choose one or more —
 
 Pioneer: legal / Arena収録: yes　出どころ: deck:soulflayer_v8;list:soulflayer_v8_pool　https://scryfall.com/card/inr/101/collective-brutality
 
+## 爆裂の技（Combustion Technique）
+
+{1}{R}　Instant — Lesson
+
+```
+Combustion Technique deals damage equal to 2 plus the number of Lesson cards in your graveyard to target creature. If that creature would die this turn, exile it instead.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/tla/128/combustion-technique
+
 ## 神々との融和（Commune with the Gods）
 
 {1}{G}　Sorcery
@@ -571,7 +612,7 @@ Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8　https://s
 Destroy each nonland permanent with mana value 2 or less. Add {B} or {G} for each permanent destroyed this way.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;list:soulflayer_v8　https://scryfall.com/card/soc/302/culling-ritual
+Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;list:meta_2026-12;list:soulflayer_v8　https://scryfall.com/card/soc/302/culling-ritual
 
 ## 冷笑的な一匹狼（Cynical Loner）
 
@@ -743,6 +784,17 @@ Counter target spell with mana value 4 or greater.
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:izzet_phoenix　https://scryfall.com/card/woe/47/disdainful-stroke
+
+## ゼロ除算（Divide by Zero）
+
+{2}{U}　Instant
+
+```
+Return target spell or permanent with mana value 1 or greater to its owner's hand.
+Learn. (You may reveal a Lesson card you own from outside the game and put it into your hand, or discard a card to draw a card.)
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/stx/41/divide-by-zero
 
 ## メカの天才（Does Machines）
 
@@ -968,7 +1020,7 @@ Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　http
 Choose odd or even. Exile each creature with mana value of the chosen quality. (Zero is even.)
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/iko/88/extinction-event
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12;list:soulflayer_v8_pool　https://scryfall.com/card/iko/88/extinction-event
 
 ## 鏡割りの寓話 // キキジキの鏡像（Fable of the Mirror-Breaker // Reflection of Kiki-Jiki）
 
@@ -1072,7 +1124,7 @@ Kicker {4} (You may pay an additional {4} as you cast this spell.)
 Firebending Lesson deals 2 damage to target creature. If this spell was kicked, it deals 5 damage to that creature instead.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/tla/138/firebending-lesson
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12;list:opponents　https://scryfall.com/card/tla/138/firebending-lesson
 
 ## フラッシュバック（Flashback）
 
@@ -1225,7 +1277,18 @@ Players can't cast spells from graveyards or libraries.
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/m20/227/grafdiggers-cage
 
-## 墓場の研究者（Grave Researcher // Reanimate）　別名: Grave Researcher // Reanimate
+## ばあば（Gran-Gran）
+
+{U}　Legendary Creature — Human Peasant Ally　1/2
+
+```
+Whenever Gran-Gran becomes tapped, draw a card, then discard a card.
+Noncreature spells you cast cost {1} less to cast as long as there are three or more Lesson cards in your graveyard.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/tla/54/gran-gran
+
+## 墓場の研究者（Grave Researcher // Reanimate）
 
 {2}{B} // {B}　Creature — Troll Warlock // Sorcery　3/3
 
@@ -1474,7 +1537,7 @@ Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　http
 Target opponent sacrifices a creature of their choice. If they can't, they lose 2 life and you draw a card. Then repeat this process for an enchantment and a planeswalker.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;list:soulflayer_v8_pool　https://scryfall.com/card/neo/101/invoke-despair
+Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;list:meta_2026-12;list:soulflayer_v8_pool　https://scryfall.com/card/neo/101/invoke-despair
 
 ## 鉄盾のエルフ（Iron-Shield Elf）
 
@@ -1495,6 +1558,16 @@ Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryf
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: deck:soulflayer_v8;list:soulflayer_v8_pool　https://scryfall.com/card/mdd/294/island
+
+## 飲めば潤う！（It'll Quench Ya!）
+
+{1}{U}　Instant — Lesson
+
+```
+Counter target spell unless its controller pays {2}.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/tla/58/itll-quench-ya!
 
 ## ジェイスの策謀（Jace's Machinations）
 
@@ -1968,7 +2041,7 @@ Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryf
 Target creature gets +2/+0 until end of turn. Create a Monster Role token attached to it. (If you control another Role on it, put that one into the graveyard. Enchanted creature gets +1/+1 and has trample.)
 ```
 
-Pioneer: banned / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/woe/142/monstrous-rage
+Pioneer: banned / Arena収録: yes　出どころ: list:meta_2026-12;list:opponents　https://scryfall.com/card/woe/142/monstrous-rage
 
 ## 忍耐の記念碑（Monument to Endurance）
 
@@ -2036,7 +2109,7 @@ Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　http
 {1}: This land becomes a 2/2 creature with all creature types until end of turn. It's still a land.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:referenced;list:soulflayer_v8_pool　https://scryfall.com/card/trc/542/mutavault
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12;list:referenced;list:soulflayer_v8_pool　https://scryfall.com/card/trc/542/mutavault
 
 ## 神秘の論争（Mystical Dispute）
 
@@ -2242,6 +2315,17 @@ Improvised Act: You may discard a card. If you do, draw a card.
 
 Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-10　https://scryfall.com/card/fra/90/pompous-battlemage-improvised-act
 
+## 抜き打ち試験（Pop Quiz）
+
+{2}{U}　Instant
+
+```
+Draw a card.
+Learn. (You may reveal a Lesson card you own from outside the game and put it into your hand, or discard a card to draw a card.)
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/stx/49/pop-quiz
+
 ## 検死の教授（Postmortem Professor）
 
 {1}{B}　Creature — Zombie Warlock　2/2
@@ -2303,7 +2387,7 @@ Pioneer: legal / Arena収録: yes　出どころ: list:izzet_phoenix　https://s
 −6: You get an emblem with "Whenever you gain life, target opponent loses that much life."
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-10;list:soulflayer_v8　https://scryfall.com/card/sos/214/professor-dellian-fel
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-10;list:meta_2026-12;list:soulflayer_v8　https://scryfall.com/card/sos/214/professor-dellian-fel
 
 ## 象徴学の教授（Professor of Symbology）
 
@@ -2483,6 +2567,17 @@ Put target creature card from a graveyard onto the battlefield under your contro
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/znc/53/rise-from-the-grave
+
+## 吸塩鬼（Salt Vampire）
+
+{1}{B}　Creature — Vampire Shapeshifter　2/2
+
+```
+Lifelink
+When this creature enters, look at target opponent's hand. You may choose a nonland card from it. If you do, that player exiles that card, then draws a card.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/trk/127/salt-vampire
 
 ## 造反の代弁者、サムト（Samut, Voice of Dissent）
 
@@ -3010,7 +3105,7 @@ When this artifact enters, mill a card. You may play that card this turn. (To mi
 {T}: Add {R}{R}. Spend this mana only to cast instant and sorcery spells.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-10　https://scryfall.com/card/sos/132/tablet-of-discovery
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-10;list:meta_2026-12　https://scryfall.com/card/sos/132/tablet-of-discovery
 
 ## 染みついた耽溺（Tainted Indulgence）
 
@@ -3214,6 +3309,18 @@ Draw three cards. Then discard two cards unless you discard a creature card.
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/ecl/79/thirst-for-identity
 
+## 雷神、ソー（Thor, God of Thunder）
+
+{3}{R}{R}　Legendary Creature — God Warrior Hero　5/5
+
+```
+Flying
+When Thor enters, exile target Equipment, instant, or sorcery card from your graveyard. Until the end of your next turn, you may play that card.
+Whenever you cast a noncreature spell, Thor deals damage equal to that spell's mana value to any target.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/msh/156/thor-god-of-thunder
+
 ## 思考囲い（Thoughtseize）
 
 {B}　Sorcery
@@ -3356,7 +3463,7 @@ When this land enters, surveil 1. (Look at the top card of your library. You may
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8　https://scryfall.com/card/mkm/271/underground-mortuary
 
-## 不浄な別室 // 祭儀室（Unholy Annex // Ritual Chamber）
+## 不浄な別室 // 祭儀室（Unholy Annex // Ritual Chamber）　別名: Unholy Annex // Ritual Chamber
 
 {2}{B} // {3}{B}{B}　Enchantment — Room // Enchantment — Room
 
@@ -3368,7 +3475,7 @@ Ritual Chamber: When you unlock this door, create a 6/6 black Demon creature tok
 (You may cast either half. That door unlocks on the battlefield. As a sorcery, you may pay the mana cost of a locked door to unlock it.)
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;list:referenced;list:soulflayer_v8_pool　https://scryfall.com/card/dsk/118/unholy-annex-ritual-chamber
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/dsk/118/unholy-annex-ritual-chamber
 
 ## 未認可霊柩車（Unlicensed Hearse）
 
@@ -3528,6 +3635,16 @@ As this land enters, you may pay 2 life. If you don't, it enters tapped.
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;deck:soulflayer_v8;list:soulflayer_v6;list:soulflayer_v8　https://scryfall.com/card/trk/306/watery-grave
+
+## 野茂み歩き（Wildgrowth Walker）
+
+{1}{G}　Creature — Elemental　1/3
+
+```
+Whenever a creature you control explores, put a +1/+1 counter on this creature and you gain 3 life.
+```
+
+Pioneer: banned / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/xln/216/wildgrowth-walker
 
 ## ウィンターの介入（Winter's Intervention）
 
