@@ -3,6 +3,22 @@
 `tools/fetch_oracle.py` が Scryfall から 2026-12-04 に取得した。手で編集しない（次の実行で上書きされる）。
 日本語名が空欄のカードは日本語版の印刷が無い。カード名を書くときは英語名だけを使う。
 
+## 素早き救済者、アン // 大海の憤怒、アンとラー（Aang, Swift Savior // Aang and La, Ocean's Fury）
+
+{1}{W}{U}　Legendary Creature — Human Avatar Ally // Legendary Creature — Avatar Spirit Ally　2/3 // 5/5
+
+```
+Aang, Swift Savior: Flash
+Flying
+When Aang enters, airbend up to one other target creature or spell. (Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)
+Waterbend {8}: Transform Aang.
+//
+Aang and La, Ocean's Fury: Reach, trample
+Whenever Aang and La attack, put a +1/+1 counter on each tapped creature you control.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/tla/204/aang-swift-savior-aang-and-la-oceans-fury
+
 ## 愛着を捨てる（Abandon Attachments）
 
 {1}{U/R}　Instant — Lesson
@@ -129,6 +145,18 @@ Whenever you cast a noncreature spell, put a quest counter on this enchantment. 
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/trk/46/anthropological-mission
+
+## サイオニック・ウィーバー、アラクネ（Arachne, Psionic Weaver）　別名: Yera and Oski, Weaver and Guide
+
+{2}{W}　Legendary Creature — Spider Human Hero　3/3
+
+```
+Web-slinging {W} (You may cast this spell for {W} if you also return a tapped creature you control to its owner's hand.)
+As Arachne enters, look at an opponent's hand, then choose a card type other than creature.
+Spells of the chosen type cost {1} more to cast.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/om1/23/arachne-psionic-weaver
 
 ## ドロスの魔神（Archfiend of the Dross）
 
@@ -2079,6 +2107,16 @@ Infusion — At the beginning of your end step, if you gained life this turn, re
 
 Pioneer: legal / Arena収録: yes　出どころ: list:sos_candidates　https://scryfall.com/card/sos/91/moseo-veins-new-dean
 
+## モックス・アンバー（Mox Amber）
+
+{0}　Legendary Artifact
+
+```
+{T}: Add one mana of any color among legendary creatures and planeswalkers you control.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/dom/224/mox-amber
+
 ## ゼロ乗算（Multiply by Zero）
 
 {1}{B}　Instant
@@ -2512,6 +2550,17 @@ Redcap Melee deals 4 damage to target creature or planeswalker. If a nonred perm
 
 Pioneer: legal / Arena収録: yes　出どころ: list:izzet_phoenix;list:opponents　https://scryfall.com/card/eld/135/redcap-melee
 
+## 伝説の秘宝（Relic of Legends）
+
+{3}　Artifact
+
+```
+{T}: Add one mana of any color.
+Tap an untapped legendary creature you control: Add one mana of any color.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/msc/209/relic-of-legends
+
 ## 報いの呪詛（Requiting Hex）
 
 {B}　Instant
@@ -2567,6 +2616,21 @@ Put target creature card from a graveyard onto the battlefield under your contro
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/znc/53/rise-from-the-grave
+
+## 侵攻の伝令、ローナ // トレイリアの抹消者、ローナ（Rona, Herald of Invasion // Rona, Tolarian Obliterator）
+
+{1}{U}　Legendary Creature — Human Wizard // Legendary Creature — Phyrexian Wizard　1/3 // 5/5
+
+```
+Rona, Herald of Invasion: Whenever you cast a legendary spell, untap Rona.
+{T}: Draw a card, then discard a card.
+{5}{B/P}: Transform Rona. Activate only as a sorcery. ({B/P} can be paid with either {B} or 2 life.)
+//
+Rona, Tolarian Obliterator: Trample
+Whenever a source deals damage to Rona, that source's controller exiles a card from their hand at random. If it's a land card, you may put it onto the battlefield under your control. Otherwise, you may cast it without paying its mana cost.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/mom/75/rona-herald-of-invasion-rona-tolarian-obliterator
 
 ## 吸塩鬼（Salt Vampire）
 
@@ -2879,6 +2943,18 @@ If a creature card with flying was exiled with this creature's delve ability, th
 
 Pioneer: legal / Arena収録: yes　出どころ: deck:soulflayer_v8;list:soulflayer_v6;list:soulflayer_v8　https://scryfall.com/card/c20/138/soulflayer
 
+## スペクタキュラー・スパイダーマン（Spectacular Spider-Man）
+
+{1}{W}　Legendary Creature — Spider Human Hero　3/2
+
+```
+Flash
+{1}: Spectacular Spider-Man gains flying until end of turn.
+{1}, Sacrifice Spectacular Spider-Man: Creatures you control gain hexproof and indestructible until end of turn.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/pspl/6/spectacular-spider-man
+
 ## 呪文貫き（Spell Pierce）
 
 {U}　Instant
@@ -3170,6 +3246,17 @@ Destroy target creature or planeswalker that's blue or red. You gain 1 life.
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/fra/68/terminal-criticism
+
+## 祖神の使徒、テシャール（Teshar, Ancestor's Apostle）
+
+{3}{W}　Legendary Creature — Bird Cleric　2/2
+
+```
+Flying
+Whenever you cast a historic spell, return target creature card with mana value 3 or less from your graveyard to the battlefield. (Artifacts, legendaries, and Sagas are historic.)
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/soc/180/teshar-ancestors-apostle
 
 ## 度胸の試練（Test of Courage）
 
@@ -3738,6 +3825,17 @@ When Yuriko enters, choose one —
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/fra/226/yuriko-hope-from-the-shadows
+
+## ザックス・フェア（Zack Fair）
+
+{W}　Legendary Creature — Human Soldier　0/1
+
+```
+Zack Fair enters with a +1/+1 counter on it.
+{1}, Sacrifice Zack Fair: Target creature you control gains indestructible until end of turn. Put Zack Fair's counters on that creature and attach an Equipment that was attached to Zack Fair to that creature.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/fin/45/zack-fair
 
 ## 原初の夜明け、ゼタルパ（Zetalpa, Primal Dawn）
 

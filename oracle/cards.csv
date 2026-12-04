@@ -1,4 +1,11 @@
 name,ja_name,alias,mana_cost,cmc,type_line,pt,oracle_text,pioneer,arena,set,released_at,sources,scryfall_uri,fetched
+"Aang, Swift Savior // Aang and La, Ocean's Fury",素早き救済者、アン // 大海の憤怒、アンとラー,,{1}{W}{U},3.0,Legendary Creature — Human Avatar Ally // Legendary Creature — Avatar Spirit Ally,2/3 // 5/5,"Aang, Swift Savior: Flash
+Flying
+When Aang enters, airbend up to one other target creature or spell. (Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)
+Waterbend {8}: Transform Aang.
+//
+Aang and La, Ocean's Fury: Reach, trample
+Whenever Aang and La attack, put a +1/+1 counter on each tapped creature you control.",legal,yes,TLA,2025-11-21,list:opponents,https://scryfall.com/card/tla/204/aang-swift-savior-aang-and-la-oceans-fury,2026-12-04
 Abandon Attachments,愛着を捨てる,,{1}{U/R},2.0,Instant — Lesson,,"You may discard a card. If you do, draw two cards.",legal,yes,TLA,2025-11-21,list:meta_2026-12,https://scryfall.com/card/tla/205/abandon-attachments,2026-12-04
 "Abigale, Eloquent First-Year",口達者な一年生、アビゲール,,{W/B}{W/B},2.0,Legendary Creature — Bird Bard,1/1,"Flying, first strike, lifelink
 When Abigale enters, up to one other target creature loses all abilities. Put a flying counter, a first strike counter, and a lifelink counter on that creature.",legal,yes,ECL,2026-01-23,list:soulflayer_v8_pool,https://scryfall.com/card/ecl/204/abigale-eloquent-first-year,2026-12-04
@@ -18,6 +25,9 @@ Amalia Benavides Aguirre,アマリア・べナヴィデス・アギーレ,,{W}{B
 Whenever you gain life, Amalia Benavides Aguirre explores. Then destroy all other creatures if its power is exactly 20. (To have this creature explore, reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)",legal,yes,LCI,2023-11-17,list:meta_2026-12,https://scryfall.com/card/lci/221/amalia-benavides-aguirre,2026-12-04
 Annul,無効,,{U},1.0,Instant,,Counter target artifact or enchantment spell.,legal,yes,EOE,2025-08-01,list:soulflayer_v6,https://scryfall.com/card/eoe/46/annul,2026-12-04
 Anthropological Mission,文化人類学的任務,,{2}{U},3.0,Enchantment,,"Whenever you cast a noncreature spell, put a quest counter on this enchantment. Draw a card. Then discard a card unless this enchantment has three or more quest counters on it.",legal,yes,TRK,2026-11-13,list:opponents,https://scryfall.com/card/trk/46/anthropological-mission,2026-12-04
+"Arachne, Psionic Weaver",サイオニック・ウィーバー、アラクネ,"Yera and Oski, Weaver and Guide",{2}{W},3.0,Legendary Creature — Spider Human Hero,3/3,"Web-slinging {W} (You may cast this spell for {W} if you also return a tapped creature you control to its owner's hand.)
+As Arachne enters, look at an opponent's hand, then choose a card type other than creature.
+Spells of the chosen type cost {1} more to cast.",legal,yes,OM1,2025-09-23,list:opponents,https://scryfall.com/card/om1/23/arachne-psionic-weaver,2026-12-04
 Archfiend of the Dross,ドロスの魔神,,{2}{B}{B},4.0,Creature — Phyrexian Demon,6/6,"Flying
 This creature enters with four oil counters on it.
 At the beginning of your upkeep, remove an oil counter from this creature. Then if it has no oil counters on it, you lose the game.
@@ -419,6 +429,7 @@ Whenever this creature deals combat damage to a player, you may draw a card. If 
 "Moseo, Vein's New Dean",脈の新学部長、モセオ,,{2}{B},3.0,Legendary Creature — Bird Skeleton Warlock,2/1,"Flying
 When Moseo enters, create a 1/1 black and green Pest creature token with ""Whenever this token attacks, you gain 1 life.""
 Infusion — At the beginning of your end step, if you gained life this turn, return up to one target creature card with mana value X or less from your graveyard to the battlefield, where X is the amount of life you gained this turn.",legal,yes,SOS,2026-04-24,list:sos_candidates,https://scryfall.com/card/sos/91/moseo-veins-new-dean,2026-12-04
+Mox Amber,モックス・アンバー,,{0},0.0,Legendary Artifact,,{T}: Add one mana of any color among legendary creatures and planeswalkers you control.,legal,yes,DOM,2018-04-27,list:opponents,https://scryfall.com/card/dom/224/mox-amber,2026-12-04
 Multiply by Zero,ゼロ乗算,,{1}{B},2.0,Instant,,Target creature has base power and toughness 0/0 until end of turn.,legal,yes,FRA,2026-10-02,list:soulflayer_v8_pool,https://scryfall.com/card/fra/58/multiply-by-zero,2026-12-04
 Multiversal Passage,マルチバースへの通り道,,,0.0,Land,,"As this land enters, choose a basic land type. Then you may pay 2 life. If you don't, it enters tapped.
 This land is the chosen type.",legal,yes,SPM,2025-09-26,list:soulflayer_v8_pool,https://scryfall.com/card/spm/180/multiversal-passage,2026-12-04
@@ -510,6 +521,8 @@ Warp {1}{U}",legal,yes,EOE,2025-08-01,deck:archfiend_alteration_v0,https://scryf
 Whenever Raph & Mikey attack, reveal cards from the top of your library until you reveal a creature card. Put that card onto the battlefield tapped and attacking and the rest on the bottom of your library in a random order.",legal,yes,TMT,2026-03-06,list:meta_2026-10;list:soulflayer_v8_pool,https://scryfall.com/card/tmt/167/raph-&-mikey-troublemakers,2026-12-04
 Reckless Rage,無謀な怒り,,{R},1.0,Instant,,Reckless Rage deals 4 damage to target creature you don't control and 2 damage to target creature you control.,legal,yes,RIX,2018-01-19,list:opponents,https://scryfall.com/card/rix/110/reckless-rage,2026-12-04
 Redcap Melee,レッドキャップの乱闘,,{R},1.0,Instant,,"Redcap Melee deals 4 damage to target creature or planeswalker. If a nonred permanent is dealt damage this way, you sacrifice a land.",legal,yes,ELD,2019-10-04,list:izzet_phoenix;list:opponents,https://scryfall.com/card/eld/135/redcap-melee,2026-12-04
+Relic of Legends,伝説の秘宝,,{3},3.0,Artifact,,"{T}: Add one mana of any color.
+Tap an untapped legendary creature you control: Add one mana of any color.",legal,yes,MSC,2026-06-26,list:opponents,https://scryfall.com/card/msc/209/relic-of-legends,2026-12-04
 Requiting Hex,報いの呪詛,,{B},1.0,Instant,,"As an additional cost to cast this spell, you may blight 1. (You may put a -1/-1 counter on a creature you control.)
 Destroy target creature with mana value 2 or less. If this spell's additional cost was paid, you gain 2 life.",legal,yes,ECL,2026-01-23,list:soulflayer_v8_pool,https://scryfall.com/card/ecl/116/requiting-hex,2026-12-04
 Resentful Revelation,隠された真実,,{1}{B},2.0,Sorcery,,"Look at the top three cards of your library. Put one of them into your hand and the rest into your graveyard.
@@ -521,6 +534,12 @@ Restless Cottage,眠らずの小屋,,,0.0,Land,,"This land enters tapped.
 {2}{B}{G}: This land becomes a 4/4 black and green Horror creature until end of turn. It's still a land.
 Whenever this land attacks, create a Food token and exile up to one target card from a graveyard.",legal,yes,WOE,2023-09-08,list:soulflayer_v8_pool,https://scryfall.com/card/woe/258/restless-cottage,2026-12-04
 Rise from the Grave,墓場からの復活,,{4}{B},5.0,Sorcery,,Put target creature card from a graveyard onto the battlefield under your control. That creature is a black Zombie in addition to its other colors and types.,legal,yes,ZNC,2020-09-25,list:soulflayer_v8_pool,https://scryfall.com/card/znc/53/rise-from-the-grave,2026-12-04
+"Rona, Herald of Invasion // Rona, Tolarian Obliterator",侵攻の伝令、ローナ // トレイリアの抹消者、ローナ,,{1}{U},2.0,Legendary Creature — Human Wizard // Legendary Creature — Phyrexian Wizard,1/3 // 5/5,"Rona, Herald of Invasion: Whenever you cast a legendary spell, untap Rona.
+{T}: Draw a card, then discard a card.
+{5}{B/P}: Transform Rona. Activate only as a sorcery. ({B/P} can be paid with either {B} or 2 life.)
+//
+Rona, Tolarian Obliterator: Trample
+Whenever a source deals damage to Rona, that source's controller exiles a card from their hand at random. If it's a land card, you may put it onto the battlefield under your control. Otherwise, you may cast it without paying its mana cost.",legal,yes,MOM,2023-04-21,list:opponents,https://scryfall.com/card/mom/75/rona-herald-of-invasion-rona-tolarian-obliterator,2026-12-04
 Salt Vampire,吸塩鬼,,{1}{B},2.0,Creature — Vampire Shapeshifter,2/2,"Lifelink
 When this creature enters, look at target opponent's hand. You may choose a nonland card from it. If you do, that player exiles that card, then draws a card.",legal,yes,TRK,2026-11-13,list:meta_2026-12,https://scryfall.com/card/trk/127/salt-vampire,2026-12-04
 "Samut, Voice of Dissent",造反の代弁者、サムト,,{3}{R}{G},5.0,Legendary Creature — Human Warrior,3/4,"Flash
@@ -580,6 +599,9 @@ Soul-Scar Mage,損魂魔道士,,{R},1.0,Creature — Human Wizard,1/2,"Prowess
 If a source you control would deal noncombat damage to a creature an opponent controls, put that many -1/-1 counters on that creature instead.",legal,yes,AKH,2017-04-28,list:opponents,https://scryfall.com/card/akh/148/soul-scar-mage,2026-12-04
 Soulflayer,魂剥ぎ,,{4}{B}{B},6.0,Creature — Demon,4/4,"Delve (Each card you exile from your graveyard while casting this spell pays for {1}.)
 If a creature card with flying was exiled with this creature's delve ability, this creature has flying. The same is true for first strike, double strike, deathtouch, haste, hexproof, indestructible, lifelink, reach, trample, and vigilance.",legal,yes,C20,2020-04-17,deck:soulflayer_v8;list:soulflayer_v6;list:soulflayer_v8,https://scryfall.com/card/c20/138/soulflayer,2026-12-04
+Spectacular Spider-Man,スペクタキュラー・スパイダーマン,,{1}{W},2.0,Legendary Creature — Spider Human Hero,3/2,"Flash
+{1}: Spectacular Spider-Man gains flying until end of turn.
+{1}, Sacrifice Spectacular Spider-Man: Creatures you control gain hexproof and indestructible until end of turn.",legal,yes,PSPL,2025-10-24,list:opponents,https://scryfall.com/card/pspl/6/spectacular-spider-man,2026-12-04
 Spell Pierce,呪文貫き,,{U},1.0,Instant,,Counter target noncreature spell unless its controller pays {2}.,legal,yes,DFT,2025-02-14,list:opponents,https://scryfall.com/card/dft/64/spell-pierce,2026-12-04
 Sphinx of the Final Word,終止符のスフィンクス,,{5}{U}{U},7.0,Creature — Sphinx,5/5,"This spell can't be countered.
 Flying
@@ -638,6 +660,8 @@ Exile target artifact or enchantment. If this spell was kicked, exile target non
 −8: You get an emblem with ""Whenever you draw a card, exile target permanent an opponent controls.""",legal,yes,DOM,2018-04-27,list:opponents,https://scryfall.com/card/dom/207/teferi-hero-of-dominaria,2026-12-04
 Temporary Lockdown,一時的封鎖,,{1}{W}{W},3.0,Enchantment,,"When this enchantment enters, exile each nonland permanent with mana value 2 or less until this enchantment leaves the battlefield.",legal,yes,DMU,2022-09-09,list:referenced,https://scryfall.com/card/dmu/36/temporary-lockdown,2026-12-04
 Terminal Criticism,絶望的批評,,{1}{B},2.0,Instant,,Destroy target creature or planeswalker that's blue or red. You gain 1 life.,legal,yes,FRA,2026-10-02,list:soulflayer_v8_pool,https://scryfall.com/card/fra/68/terminal-criticism,2026-12-04
+"Teshar, Ancestor's Apostle",祖神の使徒、テシャール,,{3}{W},4.0,Legendary Creature — Bird Cleric,2/2,"Flying
+Whenever you cast a historic spell, return target creature card with mana value 3 or less from your graveyard to the battlefield. (Artifacts, legendaries, and Sagas are historic.)",legal,yes,SOC,2026-04-24,list:opponents,https://scryfall.com/card/soc/180/teshar-ancestors-apostle,2026-12-04
 Test of Courage,度胸の試練,,{G},1.0,Instant,,"Choose one —
 • Alter the Past — Exile target card from a graveyard. You gain 2 life.
 • Obliterate the Transwarp Network — Destroy target artifact or enchantment with mana value 3 or less.",legal,yes,TRK,2026-11-13,list:soulflayer_v8_pool,https://scryfall.com/card/trk/220/test-of-courage,2026-12-04
@@ -765,5 +789,7 @@ Cycling {3} ({3}, Discard this card: Draw a card.)",legal,yes,SNC,2022-04-29,dec
 When Yuriko enters, choose one —
 • Target creature gets -X/-0 until end of turn, where X is the number of cards in your graveyard.
 • Surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)",legal,yes,FRA,2026-10-02,list:soulflayer_v8_pool,https://scryfall.com/card/fra/226/yuriko-hope-from-the-shadows,2026-12-04
+Zack Fair,ザックス・フェア,,{W},1.0,Legendary Creature — Human Soldier,0/1,"Zack Fair enters with a +1/+1 counter on it.
+{1}, Sacrifice Zack Fair: Target creature you control gains indestructible until end of turn. Put Zack Fair's counters on that creature and attach an Equipment that was attached to Zack Fair to that creature.",legal,yes,FIN,2025-06-13,list:opponents,https://scryfall.com/card/fin/45/zack-fair,2026-12-04
 "Zetalpa, Primal Dawn",原初の夜明け、ゼタルパ,,{6}{W}{W},8.0,Legendary Creature — Elder Dinosaur,4/8,"Flying, double strike, vigilance, trample, indestructible",legal,yes,TDC,2025-04-11,deck:soulflayer_v8;list:soulflayer_v8_pool,https://scryfall.com/card/tdc/142/zetalpa-primal-dawn,2026-12-04
 Zombify,ゾンビ化,,{3}{B},4.0,Sorcery,,Return target creature card from your graveyard to the battlefield.,legal,yes,FDN,2024-11-15,list:soulflayer_v8_pool,https://scryfall.com/card/fdn/187/zombify,2026-12-04
