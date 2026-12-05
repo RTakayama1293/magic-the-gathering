@@ -1,6 +1,6 @@
 # カードテキスト一覧
 
-`tools/fetch_oracle.py` が Scryfall から 2026-12-04 に取得した。手で編集しない（次の実行で上書きされる）。
+`tools/fetch_oracle.py` が Scryfall から 2026-12-05 に取得した。手で編集しない（次の実行で上書きされる）。
 日本語名が空欄のカードは日本語版の印刷が無い。カード名を書くときは英語名だけを使う。
 
 ## 素早き救済者、アン // 大海の憤怒、アンとラー（Aang, Swift Savior // Aang and La, Ocean's Fury）
@@ -3269,6 +3269,28 @@ Choose one —
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/trk/220/test-of-courage
+
+## スレイベンの守護者、サリア（Thalia, Guardian of Thraben）
+
+{1}{W}　Legendary Creature — Human Soldier　2/1
+
+```
+First strike
+Noncreature spells cost {1} more to cast.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/vow/38/thalia-guardian-of-thraben
+
+## 異端聖戦士、サリア（Thalia, Heretic Cathar）
+
+{2}{W}　Legendary Creature — Human Soldier　3/2
+
+```
+First strike
+Creatures and nonbasic lands your opponents control enter tapped.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/inr/44/thalia-heretic-cathar
 
 ## 夜明けのアルカイック（The Dawning Archaic）
 
