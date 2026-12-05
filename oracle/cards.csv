@@ -57,6 +57,10 @@ When Atraxa enters, reveal the top ten cards of your library. For each card type
 Auntie's Sentence,婆の宣告,,{1}{B},2.0,Sorcery,,"Choose one —
 • Target opponent reveals their hand. You choose a nonland permanent card from it. That player discards that card.
 • Target creature gets -2/-2 until end of turn.",legal,yes,ECL,2026-01-23,list:soulflayer_v8_pool,https://scryfall.com/card/ecl/85/aunties-sentence,2026-12-05
+Aven Interrupter,エイヴンの阻む者,,{1}{W}{W},3.0,Creature — Bird Rogue,2/2,"Flash
+Flying
+When this creature enters, exile target spell. It becomes plotted. (Its owner may cast it as a sorcery on a later turn without paying its mana cost.)
+Spells your opponents cast from graveyards or from exile cost {2} more to cast.",legal,yes,OTJ,2024-04-19,list:opponents,https://scryfall.com/card/otj/4/aven-interrupter,2026-12-05
 Badgermole Cub,アナグマモグラの仔,,{1}{G},2.0,Creature — Badger Mole,2/2,"When this creature enters, earthbend 1. (Target land you control becomes a 0/0 creature with haste that's still a land. Put a +1/+1 counter on it. When it dies or is exiled, return it to the battlefield tapped.)
 Whenever you tap a creature for mana, add an additional {G}.",banned,yes,TLA,2025-11-21,list:meta_2026-10;list:meta_2026-12,https://scryfall.com/card/tla/167/badgermole-cub,2026-12-05
 Balustrade Spy,欄干のスパイ,,{3}{B},4.0,Creature — Vampire Rogue,2/3,"Flying

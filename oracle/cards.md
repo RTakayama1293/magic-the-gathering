@@ -268,6 +268,19 @@ Choose one —
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/ecl/85/aunties-sentence
 
+## エイヴンの阻む者（Aven Interrupter）
+
+{1}{W}{W}　Creature — Bird Rogue　2/2
+
+```
+Flash
+Flying
+When this creature enters, exile target spell. It becomes plotted. (Its owner may cast it as a sorcery on a later turn without paying its mana cost.)
+Spells your opponents cast from graveyards or from exile cost {2} more to cast.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/otj/4/aven-interrupter
+
 ## アナグマモグラの仔（Badgermole Cub）
 
 {1}{G}　Creature — Badger Mole　2/2
