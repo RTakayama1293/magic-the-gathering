@@ -1,6 +1,6 @@
 # カードテキスト一覧
 
-`tools/fetch_oracle.py` が Scryfall から 2026-12-06 に取得した。手で編集しない（次の実行で上書きされる）。
+`tools/fetch_oracle.py` が Scryfall から 2026-12-07 に取得した。手で編集しない（次の実行で上書きされる）。
 日本語名が空欄のカードは日本語版の印刷が無い。カード名を書くときは英語名だけを使う。
 
 ## 素早き救済者、アン // 大海の憤怒、アンとラー（Aang, Swift Savior // Aang and La, Ocean's Fury）
@@ -1219,6 +1219,17 @@ Spell mastery — If there are two or more instant and/or sorcery cards in your 
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/ori/178/gather-the-pack
+
+## ジェネシス装置（Genesis Device）
+
+{2}{G}　Legendary Artifact
+
+```
+When Genesis Device enters, search your library for a basic land card or Planet card, put it onto the battlefield tapped, then shuffle.
+{3}{G}{G}, {T}, Sacrifice Genesis Device: Sacrifice any number of lands you control, then search your library for up to that many land cards, put them onto the battlefield tapped, then shuffle. Activate only as a sorcery.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/trk/200/genesis-device
 
 ## 発芽の実習（Germination Practicum）
 
@@ -2978,6 +2989,17 @@ Counter target noncreature spell unless its controller pays {2}.
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/dft/64/spell-pierce
 
+## 洞窟探検（Spelunking）
+
+{2}{G}　Enchantment
+
+```
+When this enchantment enters, draw a card, then you may put a land card from your hand onto the battlefield. If you put a Cave onto the battlefield this way, you gain 4 life.
+Lands you control enter untapped.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/lci/213/spelunking
+
 ## 終止符のスフィンクス（Sphinx of the Final Word）
 
 {5}{U}{U}　Creature — Sphinx　5/5
@@ -3746,6 +3768,18 @@ Choose one —
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/fra/71/vraskas-final-mercy
+
+## ワープ・スピード（Warp Speed）
+
+{2}{G}　Enchantment
+
+```
+Lands you control enter untapped.
+When this enchantment enters, search your library for a basic land card or Planet card, reveal it, put it into your hand, then shuffle.
+Strange new worlds — {7}{U}{U}, Sacrifice this enchantment: Draw two cards. This ability costs {X} less to activate, where X is the number of differently named lands you control.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/trk/223/warp-speed
 
 ## 湿った墓（Watery Grave）
 
