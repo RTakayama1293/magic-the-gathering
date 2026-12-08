@@ -1,0 +1,233 @@
+# 変態魔神（Archfiend Alteration）の役割別の候補カード（notes/archfiend_card_pool.md、2026-12-08）
+# --- 大会でよく採用されている汎用カード（MTGGoldfish、2026-12-08） ---
+Thoughtseize
+Fatal Push
+Mystical Dispute
+Ashiok, Dream Render
+Change the Equation
+Boomerang Basics
+Duress
+Bitter Triumph
+Spell Snare
+Abrupt Decay
+Spell Pierce
+Abrade
+Strategic Betrayal
+Sheoldred, the Apocalypse
+Into the Flood Maw
+Fiery Impulse
+Engineered Explosives
+Stock Up
+Unlicensed Hearse
+The Theorist, Jace Beleren
+Stormchaser's Talent
+Anger of the Gods
+Fear of Missing Out
+Kroxa, Titan of Death's Hunger
+Salt Vampire
+Graveyard Trespasser
+Curse-Marred Demon
+Go Blank
+Torch the Tower
+Go for the Throat
+Sheoldred's Edict
+Kolaghan's Command
+Liliana of the Veil
+Cut Down
+Fire Magic
+Ray of Enfeeblement
+The Meathook Massacre
+Hidetsugu Consumes All
+Necromentia
+Extinction Event
+Invoke Despair
+Faerie Miscreant
+Mockingbird
+Floodpits Drowner
+Moon-Circuit Hacker
+Momentum Breaker
+Nowhere to Run
+Kaito, Bane of Nightmares
+Ghost Vacuum
+Path of Peril
+Enduring Curiosity
+Languish
+Leyline of the Void
+Culling Ritual
+Unholy Annex
+Professor Dellian Fel
+Mutavault
+Blazemire Verge
+Gloomlake Verge
+Riverpyre Verge
+Blightstep Pathway
+Clearwater Pathway
+Riverglide Pathway
+Takenuma, Abandoned Mire
+Castle Locthwain
+Urborg, Tomb of Yawgmoth
+Otawara, Soaring City
+Sokenzan, Crucible of Defiance
+Petrified Hamlet
+The Unicomplex
+# --- 2026-04以降のセットの除去 ---
+Transporter Malfunction
+Plasma Cascade
+Khaaaaaaaaaaaannn!
+Encounter the Unknown
+Resistance Is Futile
+Impossible Choice
+Eject the Warp Core
+Last Gasp
+Theorix Charm
+Stingerquill Charm
+Clash of Elements
+Wrath of the Bloodmane
+No Admittance
+Fulminous Forte
+Essence Burn
+Vraska's Final Mercy
+Terminal Criticism
+Silence the Echo
+Multiply by Zero
+Break Under Pressure
+Pinecone Strike
+Stir Up Trouble
+Gnashing of Teeth
+Bilbo's Deadly Slice
+Lightning Strike
+Shock
+Dark Deed
+Pumpkin Bombardment
+The Spot's Portal
+Doomfall
+Doom Blade
+Vibrant Outburst
+Traumatic Critique
+Prismari Charm
+Unsubtle Mockery
+Impractical Joke
+Foolish Fate
+End of the Hunt
+Whoosh!
+Cyclonic Rift
+Banishing Betrayal
+Test of Courage
+Witherbloom Charm
+Grapple with Death
+Glorious Decay
+Vindictive Triumph
+Silverquill Charm
+Erode
+Harsh Annotation
+Social Snub
+Engineered Explosives
+The Wrath of Khan
+Lich's Relic
+Crude Bent Blade
+Kobayashi Maru Scenario
+The Echoverse Fulcrum
+Solitary Cell
+# --- ハンデス・打ち消し ---
+Stinging Vitriol
+Solve for Disappointment
+Send in the Pest
+Mind Roots
+Highly Illogical
+Consider the Prime Directive
+Refute
+Precise Redaction
+Icy Reception
+Countersculpt
+Sound the Trumpets
+Mana Sculpt
+Essence Scatter
+Brazen Bluff
+Subcommander T'Pol
+Quandrix Charm
+# --- 全体除去 ---
+D'Ghor Bloodletter
+Rise of the Deathbringer
+Withering Curse
+Desolation of Smaug
+Avengers: Under Siege
+Splatter Technique
+Artistic Process
+Avengers Disassembled
+The Destruction of Praxis
+Vicious Rivalry
+# --- 置物・墓地・土地への対策 ---
+Goblin Cratermaker
+Burn, Burn, Tree and Fern
+Perils of the Past
+HULK SMASH!
+Dathon and Picard at El-Adrel
+Shattered Acolyte
+Lorehold Charm
+Plan for All Outcomes
+Test of Loyalty
+Commander Raffi Musiker
+Gollum the Abandoned
+Afterthought Sentry
+Sela, Tal Shiar Paradox
+Alpine Moon
+Cleansing Wildfire
+Price of Freedom
+Magmatic Hellkite
+Krenko's Buzzcrusher
+Sunspine Lynx
+Zhao, the Moon Slayer
+Bumi Bash
+Maelstrom Artisan
+Kai Winn, Faithless Leader
+Damping Sphere
+# --- 脅威とカードを引く手段（2026-04以降） ---
+Chandra, Torch of Defiance
+Garruk, Veiled Butcher
+Chandra, Chill of Compliance
+Ral Zarek, Guest Lecturer
+Tasha Yar, Out of Time
+Liliana the Repentant
+The Sackville-Bagginses
+Gollum, Riddle Master
+Black Widow, Super Spy
+The Wondrous Wasp
+Loki, God of Mischief
+Scheming Silvertongue
+Postmortem Professor
+Emeritus of Conflict
+The Ruinous Wrecking Crew
+Worf, Intelligence Contractor
+Elim Garak, Simple Tailor
+Captain James T. Kirk
+Gideon the Oathless
+Ingris Stingerquill
+Frostbite Pyromental
+Seasoned Cryomancer
+The Master of Lake-town
+Azog, Moria's Ruin
+Moseo, Vein's New Dean
+Skycoach Conductor
+Jadzi, Steward of Fate
+Gowron, Eager for Battle
+Khan, Vengeful Heart
+Wesley Crusher, Starfleet Cadet
+Null Summoner
+Darklight Phoenix
+Sphinx of False Conclusions
+Smaug the Magnificent
+Head of the Hunt
+Taskmaster, Mercenary Mimic
+Elektra, Daughter of the Hand
+Tragedy Feaster
+Emeritus of Woe
+Cloak and Dagger, Entwined
+Silverquill, the Disputant
+Vraska, the Cutting Glare
+Killmonger, Scourge of Wakanda
+My Precious
+Riddles in the Dark
+Along the Crooked Way
+Confusticate and Bebother
+Steal the Show
+Secret Invasion
