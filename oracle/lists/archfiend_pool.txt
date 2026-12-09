@@ -247,3 +247,7 @@ Case of the Stashed Skeleton
 # --- 名前を指定して追放するカード（対風景の変容、2026-12-09） ---
 Unmoored Ego
 Slaughter Games
+# 2026-04のv0.1にあり、最後に使ったリストから外れたカード
+Virulent Plague
+Molten Collapse
+Starting Town

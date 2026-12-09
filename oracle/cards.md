@@ -3199,7 +3199,7 @@ Choose one. If you descended this turn, you may choose both instead. (You descen
 • Destroy target noncreature, nonland permanent with mana value 1 or less.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0　https://scryfall.com/card/lci/234/molten-collapse
+Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/lci/234/molten-collapse
 
 ## 勢い挫き（Momentum Breaker）
 
@@ -3355,7 +3355,7 @@ Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://
 Counter target noncreature spell.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:referenced　https://scryfall.com/card/trc/439/negate
+Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;list:referenced　https://scryfall.com/card/trc/439/negate
 
 ## 夜帷の捕食者（Nightveil Predator）
 
@@ -4656,7 +4656,7 @@ This land enters tapped unless it's your first, second, or third turn of the gam
 {T}, Pay 1 life: Add one mana of any color.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;deck:soulflayer_v8;list:soulflayer_v6;list:soulflayer_v8　https://scryfall.com/card/fin/289/starting-town
+Pioneer: legal / Arena収録: yes　出どころ: deck:soulflayer_v8;list:archfiend_pool;list:soulflayer_v6;list:soulflayer_v8　https://scryfall.com/card/fin/289/starting-town
 
 ## 人気をさらう（Steal the Show）
 
@@ -5569,6 +5569,19 @@ Unsubtle Mockery deals 4 damage to target creature. Surveil 1. (Look at the top 
 
 Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/sos/136/unsubtle-mockery
 
+## 間の悪い故障（Untimely Malfunction）
+
+{1}{R}　Instant
+
+```
+Choose one —
+• Destroy target artifact.
+• Change the target of target spell or ability with a single target.
+• One or two target creatures can't block this turn.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0　https://scryfall.com/card/dsk/161/untimely-malfunction
+
 ## ヨーグモスの墳墓、アーボーグ（Urborg, Tomb of Yawgmoth）
 
 　Legendary Land
@@ -5686,7 +5699,7 @@ Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://
 Creature tokens get -2/-2.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0　https://scryfall.com/card/dtk/125/virulent-plague
+Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/dtk/125/virulent-plague
 
 ## ヴォーデイリアの冒涜者、ヴォハー（Vohar, Vodalian Desecrator）
 

@@ -667,7 +667,7 @@ Mockingbird,マネドリ,,{X}{U},1.0,Creature — Bird Bard,1/1,"Flying
 You may have this creature enter as a copy of any creature on the battlefield with mana value less than or equal to the amount of mana spent to cast this creature, except it's a Bird in addition to its other types and it has flying.",legal,yes,BLB,2024-08-02,list:archfiend_pool,https://scryfall.com/card/blb/61/mockingbird,2026-12-09
 Molten Collapse,溶鉄の崩壊,,{B}{R},2.0,Sorcery,,"Choose one. If you descended this turn, you may choose both instead. (You descended if a permanent card was put into your graveyard from anywhere.)
 • Destroy target creature or planeswalker.
-• Destroy target noncreature, nonland permanent with mana value 1 or less.",legal,yes,LCI,2023-11-17,deck:archfiend_alteration_v0,https://scryfall.com/card/lci/234/molten-collapse,2026-12-09
+• Destroy target noncreature, nonland permanent with mana value 1 or less.",legal,yes,LCI,2023-11-17,list:archfiend_pool,https://scryfall.com/card/lci/234/molten-collapse,2026-12-09
 Momentum Breaker,勢い挫き,,{1}{B},2.0,Enchantment,,"Start your engines! (If you have no speed, it starts at 1. It increases once on each of your turns when an opponent loses life. Max speed is 4.)
 When this enchantment enters, each opponent sacrifices a creature or Vehicle of their choice. Each opponent who can't discards a card.
 {2}, Sacrifice this enchantment: You gain life equal to your speed.",legal,yes,DFT,2025-02-14,list:archfiend_pool,https://scryfall.com/card/dft/97/momentum-breaker,2026-12-09
@@ -697,7 +697,7 @@ Draw two cards.",legal,yes,HOB,2026-08-14,list:archfiend_pool,https://scryfall.c
 Mystical Dispute,神秘の論争,,{2}{U},3.0,Instant,,"This spell costs {2} less to cast if it targets a blue spell.
 Counter target spell unless its controller pays {3}.",legal,yes,ELD,2019-10-04,list:archfiend_pool;list:izzet_phoenix;list:referenced,https://scryfall.com/card/eld/58/mystical-dispute,2026-12-09
 Necromentia,屍呆症,,{1}{B}{B},3.0,Sorcery,,"Choose a card name other than a basic land card name. Search target opponent's graveyard, hand, and library for any number of cards with that name and exile them. That player shuffles, then creates a 2/2 black Zombie creature token for each card exiled from their hand this way.",legal,yes,M21,2020-07-03,list:archfiend_pool,https://scryfall.com/card/m21/116/necromentia,2026-12-09
-Negate,否認,,{1}{U},2.0,Instant,,Counter target noncreature spell.,legal,yes,TRC,2026-11-13,list:referenced,https://scryfall.com/card/trc/439/negate,2026-12-09
+Negate,否認,,{1}{U},2.0,Instant,,Counter target noncreature spell.,legal,yes,TRC,2026-11-13,deck:archfiend_alteration_v0;list:referenced,https://scryfall.com/card/trc/439/negate,2026-12-09
 Nightveil Predator,夜帷の捕食者,,{U}{U}{B}{B},4.0,Creature — Vampire,3/3,"Flying, deathtouch
 Hexproof (This creature can't be the target of spells or abilities your opponents control.)",legal,yes,RVR,2024-01-12,list:soulflayer_v8_pool,https://scryfall.com/card/rvr/206/nightveil-predator,2026-12-09
 No Admittance,入場不可,,{1}{R},2.0,Sorcery,,"No Admittance deals 3 damage to any target.
@@ -963,7 +963,7 @@ Splinter's Technique,スプリンターの奥義,,{3}{B},4.0,Sorcery,,"Sneak {1}
 Search your library for a card, put that card into your hand, then shuffle.",legal,yes,TMT,2026-03-06,list:archfiend_pool,https://scryfall.com/card/tmt/80/splinters-technique,2026-12-09
 Starting Town,始まりの町,,,0.0,Land — Town,,"This land enters tapped unless it's your first, second, or third turn of the game.
 {T}: Add {C}.
-{T}, Pay 1 life: Add one mana of any color.",legal,yes,FIN,2025-06-13,deck:archfiend_alteration_v0;deck:soulflayer_v8;list:soulflayer_v6;list:soulflayer_v8,https://scryfall.com/card/fin/289/starting-town,2026-12-09
+{T}, Pay 1 life: Add one mana of any color.",legal,yes,FIN,2025-06-13,deck:soulflayer_v8;list:archfiend_pool;list:soulflayer_v6;list:soulflayer_v8,https://scryfall.com/card/fin/289/starting-town,2026-12-09
 Steal the Show,人気をさらう,,{2}{R},3.0,Sorcery,,"Choose one or both —
 • Target player discards any number of cards, then draws that many cards.
 • Steal the Show deals damage equal to the number of instant and sorcery cards in your graveyard to target creature or planeswalker.",legal,yes,SOS,2026-04-24,list:archfiend_pool,https://scryfall.com/card/sos/130/steal-the-show,2026-12-09
@@ -1164,6 +1164,10 @@ Unstoppable Slasher,止められぬ斬鬼,,{2}{B},3.0,Creature — Zombie Assass
 Whenever this creature deals combat damage to a player, they lose half their life, rounded up.
 When this creature dies, if it had no counters on it, return it to the battlefield tapped under its owner's control with two stun counters on it.",legal,yes,DSK,2024-09-27,list:opponents,https://scryfall.com/card/dsk/119/unstoppable-slasher,2026-12-09
 Unsubtle Mockery,あからさまな嘲り,,{2}{R},3.0,Instant,,Unsubtle Mockery deals 4 damage to target creature. Surveil 1. (Look at the top card of your library. You may put it into your graveyard.),legal,yes,SOS,2026-04-24,list:archfiend_pool,https://scryfall.com/card/sos/136/unsubtle-mockery,2026-12-09
+Untimely Malfunction,間の悪い故障,,{1}{R},2.0,Instant,,"Choose one —
+• Destroy target artifact.
+• Change the target of target spell or ability with a single target.
+• One or two target creatures can't block this turn.",legal,yes,DSK,2024-09-27,deck:archfiend_alteration_v0,https://scryfall.com/card/dsk/161/untimely-malfunction,2026-12-09
 "Urborg, Tomb of Yawgmoth",ヨーグモスの墳墓、アーボーグ,,,0.0,Legendary Land,,Each land is a Swamp in addition to its other land types.,legal,yes,TSR,2021-03-19,deck:soulflayer_v8;list:archfiend_pool;list:soulflayer_v6;list:soulflayer_v8,https://scryfall.com/card/tsr/287/urborg-tomb-of-yawgmoth,2026-12-09
 "Valgavoth, Terror Eater",恐怖を喰うもの、ヴァルガヴォス,,{6}{B}{B}{B},9.0,Legendary Creature — Elder Demon,9/9,"Flying, lifelink
 Ward—Sacrifice three nonland permanents.
@@ -1183,7 +1187,7 @@ Destroy all artifacts and creatures with mana value X or less.",legal,yes,SOS,20
 Vile Entomber,不快な納墓役,,{2}{B}{B},4.0,Creature — Zombie Warlock,2/2,"Deathtouch (Any amount of damage this deals to a creature is enough to destroy it.)
 When this creature enters, search your library for a card, put that card into your graveyard, then shuffle.",legal,yes,FDN,2024-11-15,list:soulflayer_v8_pool,https://scryfall.com/card/fdn/616/vile-entomber,2026-12-09
 Vindictive Triumph,報復の勝利,,{W}{B}{B},3.0,Instant,,"Exile target creature or planeswalker. If that permanent's mana value was 3 or less, return it to the battlefield tapped under your control. Exile it at the beginning of the next end step.",legal,yes,FRA,2026-10-02,list:archfiend_pool,https://scryfall.com/card/fra/162/vindictive-triumph,2026-12-09
-Virulent Plague,悪性の疫病,,{2}{B},3.0,Enchantment,,Creature tokens get -2/-2.,legal,yes,DTK,2015-03-27,deck:archfiend_alteration_v0,https://scryfall.com/card/dtk/125/virulent-plague,2026-12-09
+Virulent Plague,悪性の疫病,,{2}{B},3.0,Enchantment,,Creature tokens get -2/-2.,legal,yes,DTK,2015-03-27,list:archfiend_pool,https://scryfall.com/card/dtk/125/virulent-plague,2026-12-09
 "Vohar, Vodalian Desecrator",ヴォーデイリアの冒涜者、ヴォハー,,{U}{B},2.0,Legendary Creature — Phyrexian Merfolk Wizard,1/2,"{T}: Draw a card, then discard a card. If you discarded an instant or sorcery card this way, each opponent loses 1 life and you gain 1 life.
 {2}, Sacrifice Vohar: You may cast target instant or sorcery card from your graveyard this turn. If that spell would be put into your graveyard, exile it instead. Activate only as a sorcery.",legal,yes,DMU,2022-09-09,list:soulflayer_v8_pool,https://scryfall.com/card/dmu/226/vohar-vodalian-desecrator,2026-12-09
 Void Extrapolator // Omit Variables,虚空の外挿者,,{1}{B} // {U/B},2.0,Creature — Aetherborn Warlock // Sorcery,2/2,"Void Extrapolator: This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.)

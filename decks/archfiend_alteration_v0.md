@@ -2,7 +2,7 @@
 
 - 区分: 現行デッキ（メイン使用）
 - ベース: 晴れる屋トライアルTop4のリスト
-- リストの版: v0.1（2026-04-22確定。2026-10-31時点でユーザーに確認し、変更なし）
+- リストの版: 最後に使ったリスト（2026-12-09にユーザーが提示）。2026-04-22に確定したv0.1から、メイン3枚とSB2枚が変わっていた（「メインデッキ」の節）。変更案は `notes/archfiend_v0_2_proposal.md`
 
 ## 勝ち筋
 
@@ -25,11 +25,11 @@
 | サーチ先 | マナ総量 | ゲームプラン | 根拠 |
 |---|---|---|---|
 | 変態変異 | 2 | コンボ。ドロスの魔神が戦場にあるとき | 戦績DB #96・#105 |
-| 選別の儀式（Culling Ritual）、衰滅（Languish） | 4 | コントロール。4マナ以下の全体除去をただで唱える | ユーザーの発言（2026-12-09） |
+| 選別の儀式（Culling Ritual）、衰滅（Languish） | 4 | コントロール。4マナ以下の全体除去をただで唱える。どちらもSBにあるので、サーチできるのはサイドインした後のゲーム | ユーザーの発言（2026-12-09） |
 | 黙示録、シェオルドレッド、鏡割りの寓話 | 4、3 | ビートダウン・ミッドレンジ | テキスト |
 
-- バーゲインで生け贄にできるのは、アーティファクト、エンチャント、トークン（テキスト）。v0.1では、鏡割りの寓話（英雄譚、ゴブリン・トークン、ゴブリンの攻撃で出る宝物）と税血の収穫者の血トークンが生け贄になる。バーゲインできないと、サーチしたカードは手札に入るだけで、別にマナを払う必要がある
-- 選別の儀式は{2}{B}{G}だが、鏡に願いをでただで唱えれば緑のマナは要らない（テキスト）
+- バーゲインで生け贄にできるのは、アーティファクト、エンチャント、トークン（テキスト）。最後に使ったリストでは、鏡割りの寓話（英雄譚、ゴブリン・トークン、ゴブリンの攻撃で出る宝物）と税血の収穫者の血トークンが生け贄になる。バーゲインできないと、サーチしたカードは手札に入るだけで、別にマナを払う必要がある
+- SBの選別の儀式は{2}{B}{G}だが、鏡に願いをでただで唱えれば緑のマナは要らない（テキスト）
 - 鏡に願いをの代わりになるサーチは無い。マナ総量4のカードを探して同じターンに唱えるには、ほかのサーチでは合計6マナ以上かかる。比較は `notes/archfiend_card_pool.md` の7章
 
 ### コンボを止められるタイミング（ルールの読み）
@@ -41,56 +41,60 @@
 
 ## メインデッキ（60）
 
+2026-12-09にユーザーが提示した、最後に使ったリスト。2026-04-22時点のこのファイルの記録（v0.1）とは次の点が違っていた。
+
+- メイン: 選別の儀式1と始まりの町2の代わりに、間の悪い故障（Untimely Malfunction）1、黒割れの崖1、闇滑りの岸1が入っている
+- SB: 溶鉄の崩壊1と悪性の疫病1の代わりに、否認（Negate）1と選別の儀式1が入っている
+
 ```
 LANDS (25)
 4 Blood Crypt
 4 Watery Grave
 2 Steam Vents
 2 Sulfurous Springs
+4 Blackcleave Cliffs
+2 Darkslick Shores
 3 Shipwreck Marsh
-3 Blackcleave Cliffs
-1 Darkslick Shores
 1 Hive of the Eye Tyrant
 1 Xander's Lounge
 1 Oscorp Industries
-2 Starting Town
 1 Swamp
 
-CREATURES (12)
+CREATURES (13)
 4 Bloodtithe Harvester
 3 Ashling, Rekindled
 4 Archfiend of the Dross
 1 Sheoldred, the Apocalypse
+1 Quantum Riddler
 
 ENCHANTMENTS / SAGAS (4)
 4 Fable of the Mirror-Breaker
 
-SPELLS (19)
+SPELLS (18)
 4 Thoughtseize
 4 Fatal Push
 2 Go for the Throat
 1 Kolaghan's Command
-1 Culling Ritual
+1 Untimely Malfunction
 3 Metamorphic Alteration
 3 Beseech the Mirror
-1 Quantum Riddler
 ```
 
 ## サイドボード（15）
 
 ```
 2 Duress
-2 Mai, Scornful Striker
 2 Kaito, Bane of Nightmares
-1 Damping Sphere
-1 Virulent Plague
+2 Mai, Scornful Striker
+1 Negate
 1 Languish
 1 Ashiok, Dream Render
 1 Go Blank
-1 Invoke Despair
 1 Unlicensed Hearse
-1 Molten Collapse
+1 Culling Ritual
+1 Invoke Despair
 1 Unholy Annex
+1 Damping Sphere
 ```
 
 ## 対面別SBプラン（確定分）
@@ -112,7 +116,7 @@ SPELLS (19)
 2026-12-09にユーザーと決めた案。実戦ではまだ使っていない。
 
 - 相手の勝ち方: 3ターン目に洞窟探検、4ターン目に墓地の準備、5ターン目に風景の変容（ユーザーの発言）。MTGGoldfishのリスト（2026-12-09）で、攻撃して勝てる大きなクリーチャーは森の轟き、ルムラ（Lumra, Bellow of the Woods）4枚だけ。ほかの勝ち手段は、タッサの神託者（Thassa's Oracle）1枚（バント・シミック）、戦慄の存在（Dread Presence）1枚（スゥルタイ）、SBの約束された終末、エムラクール（Emrakul, the Promised End）（シミック、平均1.0枚・59%）
-- IN: 殺戮遊戯（Slaughter Games）か漂流自我（Unmoored Ego）。指定するカードはルムラ（ユーザーの発言）。v0.1のSBにはどちらも無いので、入れるなら枠を決める
+- IN: 殺戮遊戯（Slaughter Games）か漂流自我（Unmoored Ego）。指定するカードはルムラ（ユーザーの発言）。最後に使ったリストのSBにはどちらも無いので、入れるなら枠を決める
 - 唱えるタイミング: 後手なら3ターン目に漂流自我か、4ターン目に殺戮遊戯（ユーザーの発言）。どちらも相手の5ターン目の風景の変容より前に唱えられる
 - 殺戮遊戯を優先する。バントとシミックの型は、SBに神秘の論争を平均3.0枚（97%）・3.6枚（100%）入れている（MTGGoldfish）。漂流自我は青い呪文なので、神秘の論争は{U}で打ち消せる。殺戮遊戯は打ち消されない（テキスト）
 - 戦場に出たルムラは、殺戮遊戯でも漂流自我でも追放できない。除去するか、ルムラに変態変異をつけてドロスの魔神のコピーにする
