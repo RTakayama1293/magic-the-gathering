@@ -32,7 +32,7 @@
 |---|---|---|
 | 除去 | 致命的な一押し（Fatal Push）4、喉首狙い（Go for the Throat）2、コラガンの命令（Kolaghan's Command）1、選別の儀式（Culling Ritual）1 | 溶鉄の崩壊（Molten Collapse）1 |
 | ハンデス | 思考囲い（Thoughtseize）4 | 強迫（Duress）2、真っ白（Go Blank）1 |
-| 脅威 | 税血の収穫者（Bloodtithe Harvester）4、Ashling, Rekindled 3、黙示録、シェオルドレッド（Sheoldred, the Apocalypse）1、鏡割りの寓話（Fable of the Mirror-Breaker）4、量子の謎かけ屋（Quantum Riddler）1 | 見下す高手、メイ（Mai, Scornful Striker）2、悪夢滅ぼし、魁渡（Kaito, Bane of Nightmares）2、絶望招来（Invoke Despair）1、不浄な別室（Unholy Annex）1 |
+| 脅威 | 税血の収穫者（Bloodtithe Harvester）4、再点火、アシュリング（Ashling, Rekindled）3、黙示録、シェオルドレッド（Sheoldred, the Apocalypse）1、鏡割りの寓話（Fable of the Mirror-Breaker）4、量子の謎かけ屋（Quantum Riddler）1 | 見下す高手、メイ（Mai, Scornful Striker）2、悪夢滅ぼし、魁渡（Kaito, Bane of Nightmares）2、絶望招来（Invoke Despair）1、不浄な別室（Unholy Annex）1 |
 | 全体除去 | なし | 衰滅（Languish）1、悪性の疫病（Virulent Plague）1 |
 | 置物・墓地・土地への対策 | コラガンの命令（アーティファクト破壊） | 減衰球（Damping Sphere）1、未認可霊柩車（Unlicensed Hearse）1、夢を引き裂く者、アショク（Ashiok, Dream Render）1 |
 
