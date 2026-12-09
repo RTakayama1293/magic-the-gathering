@@ -5,7 +5,7 @@
 | デッキ | 色 | 状態 | 詳細ファイル |
 |---|---|---|---|
 | Archfiend Alteration v0.2 | Grixis（UBR） | メイン使用。2026-12-09にv0.2に更新（禁止改定の後の環境に合わせた。経緯は `notes/archfiend_v0_2_proposal.md`）。Arenaに取り込むリストは `decks/archfiend_alteration_arena.txt` | `decks/archfiend_alteration_v0.md` |
-| 魂剥ぎ（Soulflayer）V8.5 リビエン型 | Sultai（UBG） | 2026-11-01に登録。テスト版で10〜15マッチ（戦績DBに未登録）を使い、2026-11-26にv8.2、2026-12-03にv8.3とv8.4、2026-12-08にv8.5に更新。Arenaに取り込むリストは `decks/soulflayer_v8_arena.txt` | `decks/soulflayer_v8.md` |
+| 魂剥ぎ（Soulflayer）V8.5 リビエン型 | Sultai（UBG） | 控え（2026-12-09、ユーザーの判断。メイン使用は変態魔神に戻した）。2026-11-01に登録。テスト版で10〜15マッチ（戦績DBに未登録）を使い、2026-11-26にv8.2、2026-12-03にv8.3とv8.4、2026-12-08にv8.5に更新。Arenaに取り込むリストは `decks/soulflayer_v8_arena.txt` | `decks/soulflayer_v8.md` |
 
 ## 引退済み（ARCHIVE/）
 

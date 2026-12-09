@@ -498,7 +498,7 @@ As an additional cost to cast this spell, discard a card or pay 3 life.
 Destroy target creature or planeswalker.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: deck:soulflayer_v8;list:archfiend_pool;list:soulflayer_v6;list:soulflayer_v8　https://scryfall.com/card/trc/445/bitter-triumph
+Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;deck:soulflayer_v8;list:archfiend_pool;list:soulflayer_v6;list:soulflayer_v8　https://scryfall.com/card/trc/445/bitter-triumph
 
 ## スーパースパイ、ブラック・ウィドウ（Black Widow, Super Spy）
 
@@ -830,7 +830,7 @@ Choose one —
 • Counter target red or green spell with mana value 6 or less.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/mom/50/change-the-equation
+Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;list:archfiend_pool　https://scryfall.com/card/mom/50/change-the-equation
 
 ## Clarion Conqueror
 
@@ -3080,17 +3080,6 @@ When this creature enters, destroy target nonbasic land an opponent controls. It
 
 Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/tdm/111/magmatic-hellkite
 
-## 見下す高手、メイ（Mai, Scornful Striker）
-
-{1}{B}　Legendary Creature — Human Noble Ally　2/2
-
-```
-First strike
-Whenever a player casts a noncreature spell, they lose 2 life.
-```
-
-Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0　https://scryfall.com/card/tla/109/mai-scornful-striker
-
 ## マナの合流点（Mana Confluence）
 
 　Land
@@ -4409,7 +4398,7 @@ This spell can't be countered.
 Choose a nonland card name. Search target opponent's graveyard, hand, and library for any number of cards with that name and exile them. Then that player shuffles.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/rtr/197/slaughter-games
+Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;list:archfiend_pool　https://scryfall.com/card/rtr/197/slaughter-games
 
 ## 手練（Sleight of Hand）
 
@@ -4733,7 +4722,7 @@ Pioneer: legal / Arena収録: yes　出どころ: list:opponents;list:soulflayer
 Look at the top five cards of your library. Put two of them into your hand and the rest on the bottom of your library in any order.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/dft/67/stock-up
+Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;list:archfiend_pool　https://scryfall.com/card/dft/67/stock-up
 
 ## 嵐追いの才能（Stormchaser's Talent）
 
@@ -5535,7 +5524,7 @@ Unlicensed Hearse's power and toughness are each equal to the number of cards ex
 Crew 2
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;list:archfiend_pool;list:opponents;list:soulflayer_v8　https://scryfall.com/card/snc/246/unlicensed-hearse
+Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool;list:opponents;list:soulflayer_v8　https://scryfall.com/card/snc/246/unlicensed-hearse
 
 ## 漂流自我（Unmoored Ego）
 
@@ -5918,6 +5907,18 @@ Cycling {3} ({3}, Discard this card: Draw a card.)
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0　https://scryfall.com/card/snc/260/xanders-lounge
+
+## 全てを喰らうもの、イグラ（Ygra, Eater of All）
+
+{3}{B}{G}　Legendary Creature — Elemental Cat　6/6
+
+```
+Ward—Sacrifice a Food.
+Other creatures are Food artifacts in addition to their other types and have "{2}, {T}, Sacrifice this permanent: You gain 3 life."
+Whenever a Food is put into a graveyard from the battlefield, put two +1/+1 counters on Ygra.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/blb/241/ygra-eater-of-all
 
 ## 影からの希望、百合子（Yuriko, Hope from the Shadows）
 

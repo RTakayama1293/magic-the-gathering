@@ -99,7 +99,7 @@ Search your library for a card, exile it face down, then shuffle. If this spell 
 Bilbo's Deadly Slice,ビルボの痛烈な一薙ぎ,,{1}{B}{B},3.0,Instant,,Destroy target creature.,legal,yes,HOB,2026-08-14,list:archfiend_pool,https://scryfall.com/card/hob/62/bilbos-deadly-slice,2026-12-09
 Bile Blight,胆汁病,,{B}{B},2.0,Instant,,Target creature and all other creatures with the same name as that creature get -3/-3 until end of turn.,legal,yes,BNG,2014-02-07,list:soulflayer_v8_pool,https://scryfall.com/card/bng/61/bile-blight,2026-12-09
 Bitter Triumph,苦々しい勝利,,{1}{B},2.0,Instant,,"As an additional cost to cast this spell, discard a card or pay 3 life.
-Destroy target creature or planeswalker.",legal,yes,TRC,2026-11-13,deck:soulflayer_v8;list:archfiend_pool;list:soulflayer_v6;list:soulflayer_v8,https://scryfall.com/card/trc/445/bitter-triumph,2026-12-09
+Destroy target creature or planeswalker.",legal,yes,TRC,2026-11-13,deck:archfiend_alteration_v0;deck:soulflayer_v8;list:archfiend_pool;list:soulflayer_v6;list:soulflayer_v8,https://scryfall.com/card/trc/445/bitter-triumph,2026-12-09
 "Black Widow, Super Spy",スーパースパイ、ブラック・ウィドウ,,{1}{B},2.0,Legendary Creature — Human Spy Hero,2/1,"Menace
 Whenever Black Widow deals combat damage to a player, that player exiles cards from the top of their library until they exile a nonland card. You may put a +1/+1 counter on Black Widow. If you don't, you may cast the exiled nonland card until end of turn and mana of any type can be spent to cast that spell.",legal,yes,MSH,2026-06-26,list:archfiend_pool,https://scryfall.com/card/msh/89/black-widow-super-spy,2026-12-09
 Blackcleave Cliffs,黒割れの崖,,,0.0,Land,,"This land enters tapped unless you control two or fewer other lands.
@@ -170,7 +170,7 @@ Threshold — This creature can't be blocked as long as there are seven or more 
 −7: You get an emblem with ""Whenever you cast a spell, this emblem deals 5 damage to any target.""",legal,yes,FRA,2026-10-02,list:archfiend_pool,https://scryfall.com/card/fra/244/chandra-torch-of-defiance,2026-12-09
 Change the Equation,方程式の改変,,{1}{U},2.0,Instant,,"Choose one —
 • Counter target spell with mana value 2 or less.
-• Counter target red or green spell with mana value 6 or less.",legal,yes,MOM,2023-04-21,list:archfiend_pool,https://scryfall.com/card/mom/50/change-the-equation,2026-12-09
+• Counter target red or green spell with mana value 6 or less.",legal,yes,MOM,2023-04-21,deck:archfiend_alteration_v0;list:archfiend_pool,https://scryfall.com/card/mom/50/change-the-equation,2026-12-09
 Clarion Conqueror,,,{2}{W},3.0,Creature — Dragon,3/3,"Flying
 Activated abilities of artifacts, creatures, and planeswalkers can't be activated.",legal,yes,TDM,2025-04-11,list:meta_2026-12,https://scryfall.com/card/tdm/5/clarion-conqueror,2026-12-09
 Clash of Elements,激突する元素,,{1}{U}{R},3.0,Instant,,"Choose target nonland permanent. Its owner may put it on top of their library. If they do, Clash of Elements deals 2 damage to them. If they didn't put the card on top of their library, they put it on the bottom.",legal,yes,FRA,2026-10-02,list:archfiend_pool,https://scryfall.com/card/fra/126/clash-of-elements,2026-12-09
@@ -646,8 +646,6 @@ Rocket Volley: Destroy target nonbasic land.",legal,yes,SOS,2026-04-24,list:arch
 Magebane Lizard,魔道士封じのトカゲ,,{1}{R},2.0,Creature — Lizard,1/4,"Whenever a player casts a noncreature spell, this creature deals damage to that player equal to the number of noncreature spells they've cast this turn.",legal,yes,OTJ,2024-04-19,list:opponents,https://scryfall.com/card/otj/134/magebane-lizard,2026-12-09
 Magmatic Hellkite,マグマのヘルカイト,,{2}{R}{R},4.0,Creature — Dragon,4/5,"Flying
 When this creature enters, destroy target nonbasic land an opponent controls. Its controller searches their library for a basic land card, puts it onto the battlefield tapped with a stun counter on it, then shuffles. (If a permanent with a stun counter would become untapped, remove one from it instead.)",legal,yes,TDM,2025-04-11,list:archfiend_pool,https://scryfall.com/card/tdm/111/magmatic-hellkite,2026-12-09
-"Mai, Scornful Striker",見下す高手、メイ,,{1}{B},2.0,Legendary Creature — Human Noble Ally,2/2,"First strike
-Whenever a player casts a noncreature spell, they lose 2 life.",legal,yes,TLA,2025-11-21,deck:archfiend_alteration_v0,https://scryfall.com/card/tla/109/mai-scornful-striker,2026-12-09
 Mana Confluence,マナの合流点,,,0.0,Land,,"{T}, Pay 1 life: Add one mana of any color.",legal,yes,JOU,2014-05-02,list:soulflayer_v6,https://scryfall.com/card/jou/163/mana-confluence,2026-12-09
 Mana Sculpt,マナ成形,,{1}{U}{U},3.0,Instant,,"Counter target spell. If you control a Wizard, add an amount of {C} equal to the amount of mana spent to cast that spell at the beginning of your next main phase.",legal,yes,SOS,2026-04-24,list:archfiend_pool;list:sos_candidates,https://scryfall.com/card/sos/57/mana-sculpt,2026-12-09
 March of Otherworldly Light,冥途灯りの行進,,{X}{W},1.0,Instant,,"As an additional cost to cast this spell, you may exile any number of white cards from your hand. This spell costs {2} less to cast for each card exiled this way.
@@ -914,7 +912,7 @@ All Aboard: Exile target non-Pilot creature you control, then return that card t
 Whenever Skysovereign enters or attacks, it deals 3 damage to target creature or planeswalker an opponent controls.
 Crew 3 (Tap any number of creatures you control with total power 3 or more: This Vehicle becomes an artifact creature until end of turn.)",legal,yes,NEC,2022-02-18,list:opponents,https://scryfall.com/card/nec/159/skysovereign-consul-flagship,2026-12-09
 Slaughter Games,殺戮遊戯,,{2}{B}{R},4.0,Sorcery,,"This spell can't be countered.
-Choose a nonland card name. Search target opponent's graveyard, hand, and library for any number of cards with that name and exile them. Then that player shuffles.",legal,yes,RTR,2012-10-05,list:archfiend_pool,https://scryfall.com/card/rtr/197/slaughter-games,2026-12-09
+Choose a nonland card name. Search target opponent's graveyard, hand, and library for any number of cards with that name and exile them. Then that player shuffles.",legal,yes,RTR,2012-10-05,deck:archfiend_alteration_v0;list:archfiend_pool,https://scryfall.com/card/rtr/197/slaughter-games,2026-12-09
 Sleight of Hand,手練,,{U},1.0,Sorcery,,Look at the top two cards of your library. Put one of them into your hand and the other on the bottom of your library.,legal,yes,WOE,2023-09-08,list:izzet_phoenix,https://scryfall.com/card/woe/67/sleight-of-hand,2026-12-09
 Slickshot Show-Off,精鋭射手団の目立ちたがり,,{1}{R},2.0,Creature — Bird Wizard,1/2,"Flying, haste
 Whenever you cast a noncreature spell, this creature gets +2/+0 until end of turn.
@@ -977,7 +975,7 @@ Stinging Vitriol,抉り穿つ言葉,,{B}{R},2.0,Sorcery,,Stinging Vitriol deals 
 Stir Up Trouble,事を荒だてる,,{B},1.0,Sorcery,,"As an additional cost to cast this spell, sacrifice an artifact or creature or pay {4}.
 Destroy target creature.",legal,yes,HOB,2026-08-14,list:archfiend_pool,https://scryfall.com/card/hob/84/stir-up-trouble,2026-12-09
 Stitcher's Supplier,縫い師への供給者,,{B},1.0,Creature — Zombie,1/1,"When this creature enters or dies, mill three cards. (Put the top three cards of your library into your graveyard.)",legal,yes,TDC,2025-04-11,list:opponents;list:soulflayer_v8,https://scryfall.com/card/tdc/196/stitchers-supplier,2026-12-09
-Stock Up,食糧補充,,{2}{U},3.0,Sorcery,,Look at the top five cards of your library. Put two of them into your hand and the rest on the bottom of your library in any order.,legal,yes,DFT,2025-02-14,list:archfiend_pool,https://scryfall.com/card/dft/67/stock-up,2026-12-09
+Stock Up,食糧補充,,{2}{U},3.0,Sorcery,,Look at the top five cards of your library. Put two of them into your hand and the rest on the bottom of your library in any order.,legal,yes,DFT,2025-02-14,deck:archfiend_alteration_v0;list:archfiend_pool,https://scryfall.com/card/dft/67/stock-up,2026-12-09
 Stormchaser's Talent,嵐追いの才能,,{U},1.0,Enchantment — Class,,"(Gain the next level as a sorcery to add its ability.)
 When this Class enters, create a 1/1 blue and red Otter creature token with prowess.
 {3}{U}: Level 2
@@ -1158,7 +1156,7 @@ Ritual Chamber: When you unlock this door, create a 6/6 black Demon creature tok
 (You may cast either half. That door unlocks on the battlefield. As a sorcery, you may pay the mana cost of a locked door to unlock it.)",legal,yes,DSK,2024-09-27,list:meta_2026-12,https://scryfall.com/card/dsk/118/unholy-annex-ritual-chamber,2026-12-09
 Unlicensed Hearse,未認可霊柩車,,{2},2.0,Artifact — Vehicle,*/*,"{T}: Exile up to two target cards from a single graveyard.
 Unlicensed Hearse's power and toughness are each equal to the number of cards exiled with it.
-Crew 2",legal,yes,SNC,2022-04-29,deck:archfiend_alteration_v0;list:archfiend_pool;list:opponents;list:soulflayer_v8,https://scryfall.com/card/snc/246/unlicensed-hearse,2026-12-09
+Crew 2",legal,yes,SNC,2022-04-29,list:archfiend_pool;list:opponents;list:soulflayer_v8,https://scryfall.com/card/snc/246/unlicensed-hearse,2026-12-09
 Unmoored Ego,漂流自我,,{1}{U}{B},3.0,Sorcery,,"Choose a card name. Search target opponent's graveyard, hand, and library for up to four cards with that name and exile them. That player shuffles, then draws a card for each card exiled from their hand this way.",legal,yes,GRN,2018-10-05,list:archfiend_pool,https://scryfall.com/card/grn/212/unmoored-ego,2026-12-09
 Unstoppable Slasher,止められぬ斬鬼,,{2}{B},3.0,Creature — Zombie Assassin,2/3,"Deathtouch
 Whenever this creature deals combat damage to a player, they lose half their life, rounded up.
@@ -1235,6 +1233,9 @@ Wrath of the Bloodmane deals 4 damage to target creature or planeswalker.",legal
 Xander's Lounge,ザンダーの居室,,,0.0,Land — Island Swamp Mountain,,"({T}: Add {U}, {B}, or {R}.)
 This land enters tapped.
 Cycling {3} ({3}, Discard this card: Draw a card.)",legal,yes,SNC,2022-04-29,deck:archfiend_alteration_v0,https://scryfall.com/card/snc/260/xanders-lounge,2026-12-09
+"Ygra, Eater of All",全てを喰らうもの、イグラ,,{3}{B}{G},5.0,Legendary Creature — Elemental Cat,6/6,"Ward—Sacrifice a Food.
+Other creatures are Food artifacts in addition to their other types and have ""{2}, {T}, Sacrifice this permanent: You gain 3 life.""
+Whenever a Food is put into a graveyard from the battlefield, put two +1/+1 counters on Ygra.",legal,yes,BLB,2024-08-02,list:meta_2026-12,https://scryfall.com/card/blb/241/ygra-eater-of-all,2026-12-09
 "Yuriko, Hope from the Shadows",影からの希望、百合子,,{U},1.0,Legendary Creature — Human Ninja,1/1,"Flash
 When Yuriko enters, choose one —
 • Target creature gets -X/-0 until end of turn, where X is the number of cards in your graveyard.
