@@ -44,3 +44,4 @@ Jon Finkel
 Martin Jůza
 UBG
 MTGO
+MTGGoldfish

@@ -231,3 +231,19 @@ Along the Crooked Way
 Confusticate and Bebother
 Steal the Show
 Secret Invasion
+# --- 鏡に願いをの代わりになるサーチ（2026-12-09） ---
+Diabolic Intent
+Grim Tutor
+Wishclaw Talisman
+Splinter's Technique
+Sun-Spider, Nimble Webber
+Open the Armory
+Pia, Aether Ascetic
+Dark Petition
+Mastermind's Acquisition
+The Cruelty of Gix
+Hour of Victory
+Case of the Stashed Skeleton
+# --- 名前を指定して追放するカード（対風景の変容、2026-12-09） ---
+Unmoored Ego
+Slaughter Games

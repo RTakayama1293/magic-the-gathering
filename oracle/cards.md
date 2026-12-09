@@ -1,6 +1,6 @@
 # カードテキスト一覧
 
-`tools/fetch_oracle.py` が Scryfall から 2026-12-08 に取得した。手で編集しない（次の実行で上書きされる）。
+`tools/fetch_oracle.py` が Scryfall から 2026-12-09 に取得した。手で編集しない（次の実行で上書きされる）。
 日本語名が空欄のカードは日本語版の印刷が無い。カード名を書くときは英語名だけを使う。
 
 ## 素早き救済者、アン // 大海の憤怒、アンとラー（Aang, Swift Savior // Aang and La, Ocean's Fury）
@@ -93,6 +93,17 @@ Choose target spell or permanent that's red or green. Its owner puts it on their
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:izzet_phoenix;list:referenced　https://scryfall.com/card/m20/42/aether-gust
+
+## 事件現場の分析者（Aftermath Analyst）
+
+{1}{G}　Creature — Elf Detective　1/3
+
+```
+When this creature enters, mill three cards. (Put the top three cards of your library into your graveyard.)
+{3}{G}, Sacrifice this creature: Return all land cards from your graveyard to the battlefield tapped.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/eoc/91/aftermath-analyst
 
 ## 佇想の歩哨（Afterthought Sentry）
 
@@ -202,6 +213,17 @@ Spells of the chosen type cost {1} more to cast.
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/om1/23/arachne-psionic-weaver
 
+## 樹上の草食獣（Arboreal Grazer）
+
+{G}　Creature — Sloth Beast　0/3
+
+```
+Reach
+When this creature enters, you may put a land card from your hand onto the battlefield tapped.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/tdc/245/arboreal-grazer
+
 ## ドロスの魔神（Archfiend of the Dross）
 
 {2}{B}{B}　Creature — Phyrexian Demon　6/6
@@ -248,6 +270,17 @@ Whenever a creature you control with power or toughness 1 or less dies, target o
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:sos_candidates　https://scryfall.com/card/sos/74/arnyn-deathbloom-botanist
+
+## 人為的異常現象（Artificial Anomaly）
+
+　Land
+
+```
+{T}: Add {C}.
+{3}{B}, {T}, Sacrifice this land: Each opponent loses 2 life and you gain 2 life. Create a tapped Planet land token named New Planet with "{T}: Add one mana of any color."
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/trk/276/artificial-anomaly
 
 ## 美術家の才能（Artist's Talent）
 
@@ -715,6 +748,18 @@ Trample, hexproof
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/xln/179/carnage-tyrant
 
+## 謎の骸骨の事件（Case of the Stashed Skeleton）
+
+{1}{B}　Enchantment — Case
+
+```
+When this Case enters, create a 2/1 black Skeleton creature token and suspect it. (It has menace and can't block.)
+To solve — You control no suspected Skeletons. (If unsolved, solve at the beginning of your end step.)
+Solved — {1}{B}, Sacrifice this Case: Search your library for a card, put it into your hand, then shuffle. Activate only as a sorcery.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/mkm/80/case-of-the-stashed-skeleton
+
 ## ロークスワイン城（Castle Locthwain）
 
 　Land
@@ -786,6 +831,17 @@ Choose one —
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/mom/50/change-the-equation
+
+## Clarion Conqueror
+
+{2}{W}　Creature — Dragon　3/3
+
+```
+Flying
+Activated abilities of artifacts, creatures, and planeswalkers can't be activated.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/tdm/5/clarion-conqueror
 
 ## 激突する元素（Clash of Elements）
 
@@ -1096,7 +1152,7 @@ Search your library for a card, put that card into your hand, then shuffle.
 Spell mastery — If there are two or more instant and/or sorcery cards in your graveyard, add {B}{B}{B}.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/ori/90/dark-petition
+Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool;list:opponents　https://scryfall.com/card/ori/90/dark-petition
 
 ## 夜光のフェニックス（Darklight Phoenix）
 
@@ -1218,6 +1274,17 @@ Target player sacrifices a creature of their choice, then gains life equal to th
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/gtc/63/devour-flesh
 
+## 悪魔の意図（Diabolic Intent）
+
+{1}{B}　Sorcery
+
+```
+As an additional cost to cast this spell, sacrifice a creature.
+Search your library for a card, put that card into your hand, then shuffle.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/bro/89/diabolic-intent
+
 ## ダイナの導き（Dina's Guidance）
 
 {1}{B}{G}　Instant
@@ -1296,6 +1363,18 @@ Counter target noncreature spell.
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v6　https://scryfall.com/card/war/193/dovins-veto
+
+## 戦慄の存在（Dread Presence）
+
+{3}{B}　Creature — Nightmare　3/3
+
+```
+Whenever a Swamp you control enters, choose one —
+• You draw a card and you lose 1 life.
+• This creature deals 2 damage to any target and you gain 2 life.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/m20/96/dread-presence
 
 ## 戦慄翼の掃除屋（Dreadwing Scavenger）
 
@@ -1475,6 +1554,18 @@ Demonic Tutor: Search your library for a card, put that card into your hand, the
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:sos_candidates　https://scryfall.com/card/sos/80/emeritus-of-woe-demonic-tutor
+
+## 約束された終末、エムラクール（Emrakul, the Promised End）
+
+{13}　Legendary Creature — Eldrazi　13/13
+
+```
+This spell costs {1} less to cast for each card type among cards in your graveyard.
+When you cast this spell, you gain control of target opponent during that player's next turn. After that turn, that player takes an extra turn.
+Flying, trample, protection from instants
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/inr/5/emrakul-the-promised-end
 
 ## 未知との遭遇（Encounter the Unknown）
 
@@ -2102,6 +2193,16 @@ At the beginning of combat on your turn, return target Vehicle card from your gr
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents;list:soulflayer_v8_pool　https://scryfall.com/card/neo/220/greasefang-okiba-boss
 
+## 不気味な教示者（Grim Tutor）
+
+{1}{B}{B}　Sorcery
+
+```
+Search your library for a card, put that card into your hand, then shuffle. You lose 3 life.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/m21/103/grim-tutor
+
 ## 忌まわしい回収（Grisly Salvage）
 
 {B}{G}　Instant
@@ -2309,6 +2410,18 @@ If you control two or more other lands, this land enters tapped.
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0　https://scryfall.com/card/afr/258/hive-of-the-eye-tyrant
+
+## 勝利の刻（Hour of Victory）
+
+{2}{B}　Enchantment
+
+```
+Start your engines!
+When this enchantment enters, create a 2/2 black Zombie creature token.
+Max speed — {1}{B}, Sacrifice this enchantment: Search your library for a card, put it into your hand, then shuffle. Activate only as a sorcery.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/dft/91/hour-of-victory
 
 ## 検体探し（Hunt for Specimens）
 
@@ -2911,6 +3024,18 @@ When this creature enters, search your library for a black card, a green card, a
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/tdm/204/lotuslight-dancers
 
+## 森の轟き、ルムラ（Lumra, Bellow of the Woods）
+
+{4}{G}{G}　Legendary Creature — Elemental Bear　*/*
+
+```
+Reach, vigilance
+Lumra's power and toughness are each equal to the number of lands you control.
+When Lumra enters, mill four cards. Then return all land cards from your graveyard to the battlefield tapped.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/blb/183/lumra-bellow-of-the-woods
+
 ## 死の円舞曲（Macabre Waltz）
 
 {1}{B}　Sorcery
@@ -2996,6 +3121,18 @@ Exile target artifact, creature, or enchantment with mana value X or less.
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/neo/28/march-of-otherworldly-light
+
+## 首謀者の収得（Mastermind's Acquisition）
+
+{2}{B}{B}　Sorcery
+
+```
+Choose one —
+• Search your library for a card, put it into your hand, then shuffle.
+• Put a card you own from outside the game into your hand.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/rix/77/masterminds-acquisition
 
 ## 変態変異（Metamorphic Alteration）
 
@@ -3275,6 +3412,16 @@ Target creature you control gets +1/+1 and gains hexproof until end of turn. Unt
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/tla/66/octopus-form
 
+## 武器庫の開放（Open the Armory）
+
+{1}{W}　Sorcery
+
+```
+Search your library for an Aura or Equipment card, reveal it, put it into your hand, then shuffle.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/cmr/34/open-the-armory
+
 ## 選択（Opt）
 
 {U}　Instant
@@ -3413,6 +3560,16 @@ Lands with the chosen name have "{T}: Add {C}."
 
 Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/sos/259/petrified-hamlet
 
+## 霊気の苦行者、ピア（Pia, Aether Ascetic）
+
+{2}{G}　Legendary Creature — Human Druid　2/2
+
+```
+When Pia enters, you may discard a card. If you do, search your library for an enchantment card, reveal it, put it into your hand, then shuffle.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/fra/264/pia-aether-ascetic
+
 ## 毒を選べ（Pick Your Poison）
 
 {G}　Sorcery
@@ -3516,6 +3673,18 @@ Learn. (You may reveal a Lesson card you own from outside the game and put it in
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/stx/49/pop-quiz
+
+## カーフェルの港（Port of Karfell）
+
+　Land
+
+```
+This land enters tapped.
+{T}: Add {U}.
+{3}{U}{B}{B}, {T}, Sacrifice this land: Mill four cards, then return a creature card from your graveyard to the battlefield tapped. (To mill a card, put the top card of your library into your graveyard.)
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/mkc/280/port-of-karfell
 
 ## 検死の教授（Postmortem Professor）
 
@@ -4231,6 +4400,17 @@ Crew 3 (Tap any number of creatures you control with total power 3 or more: This
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/nec/159/skysovereign-consul-flagship
 
+## 殺戮遊戯（Slaughter Games）
+
+{2}{B}{R}　Sorcery
+
+```
+This spell can't be countered.
+Choose a nonland card name. Search target opponent's graveyard, hand, and library for any number of cards with that name and exile them. Then that player shuffles.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/rtr/197/slaughter-games
+
 ## 手練（Sleight of Hand）
 
 {U}　Sorcery
@@ -4455,6 +4635,17 @@ Choose one —
 
 Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/sos/231/splatter-technique
 
+## スプリンターの奥義（Splinter's Technique）
+
+{3}{B}　Sorcery
+
+```
+Sneak {1}{B} (You may cast this spell for {1}{B} if you also return an unblocked attacker you control to hand during the declare blockers step.)
+Search your library for a card, put that card into your hand, then shuffle.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/tmt/80/splinters-technique
+
 ## 始まりの町（Starting Town）
 
 　Land — Town
@@ -4628,6 +4819,17 @@ Flying
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/fin/1/summon:-bahamut
+
+## 敏捷な糸使い、サン・スパイダー（Sun-Spider, Nimble Webber）
+
+{3}{W/U}　Legendary Creature — Spider Human Hero　3/2
+
+```
+During your turn, Sun-Spider has flying.
+When Sun-Spider enters, search your library for an Aura or Equipment card, reveal it, put it into your hand, then shuffle.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/spm/154/sun-spider-nimble-webber
 
 ## 沈んだ城塞（Sunken Citadel）
 
@@ -4851,6 +5053,29 @@ Creatures and nonbasic lands your opponents control enter tapped.
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/inr/44/thalia-heretic-cathar
 
+## タッサの神託者（Thassa's Oracle）
+
+{U}{U}　Creature — Merfolk Wizard　1/3
+
+```
+When this creature enters, look at the top X cards of your library, where X is your devotion to blue. Put up to one of them on top of your library and the rest on the bottom of your library in a random order. If X is greater than or equal to the number of cards in your library, you win the game. (Each {U} in the mana costs of permanents you control counts toward your devotion to blue.)
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/thb/73/thassas-oracle
+
+## ギックスの残虐（The Cruelty of Gix）
+
+{3}{B}{B}　Enchantment — Saga
+
+```
+Read ahead (Choose a chapter and start with that many lore counters. Add one after your draw step. Skipped chapters don't trigger. Sacrifice after III.)
+I — Target opponent reveals their hand. You choose a creature or planeswalker card from it. That player discards that card.
+II — Search your library for a card, put that card into your hand, then shuffle. You lose 3 life.
+III — Put target creature card from a graveyard onto the battlefield under your control.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/dmu/87/the-cruelty-of-gix
+
 ## 夜明けのアルカイック（The Dawning Archaic）
 
 {10}　Legendary Creature — Avatar　7/7
@@ -5000,6 +5225,18 @@ As long as The Wandering Emperor entered this turn, you may activate her loyalty
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/neo/42/the-wandering-emperor
+
+## 異邦の詩人（The Wandering Minstrel）
+
+{G}{U}　Legendary Creature — Human Bard　1/3
+
+```
+Lands you control enter untapped.
+The Minstrel's Ballad — At the beginning of combat on your turn, if you control five or more Towns, create a 2/2 Elemental creature token that's all colors.
+{3}{W}{U}{B}{R}{G}: Other creatures you control get +X/+X until end of turn, where X is the number of Towns you control.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/fin/249/the-wandering-minstrel
 
 ## ワンダラス・ワスプ（The Wondrous Wasp）
 
@@ -5300,6 +5537,16 @@ Crew 2
 
 Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;list:archfiend_pool;list:opponents;list:soulflayer_v8　https://scryfall.com/card/snc/246/unlicensed-hearse
 
+## 漂流自我（Unmoored Ego）
+
+{1}{U}{B}　Sorcery
+
+```
+Choose a card name. Search target opponent's graveyard, hand, and library for up to four cards with that name and exile them. That player shuffles, then draws a card for each card exiled from their hand this way.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/grn/212/unmoored-ego
+
 ## 止められぬ斬鬼（Unstoppable Slasher）
 
 {2}{B}　Creature — Zombie Assassin　2/3
@@ -5556,6 +5803,17 @@ Winter's Intervention deals 2 damage to target creature. You gain 2 life.
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/dsk/123/winters-intervention
+
+## 願い爪のタリスマン（Wishclaw Talisman）
+
+{1}{B}　Artifact
+
+```
+This artifact enters with three wish counters on it.
+{1}, {T}, Remove a wish counter from this artifact: Search your library for a card, put it into your hand, then shuffle. An opponent gains control of this artifact. Activate only during your turn.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/fdn/617/wishclaw-talisman
 
 ## 幽愁（Wistfulness）
 
