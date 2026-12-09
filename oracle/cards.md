@@ -3080,6 +3080,17 @@ When this creature enters, destroy target nonbasic land an opponent controls. It
 
 Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/tdm/111/magmatic-hellkite
 
+## 見下す高手、メイ（Mai, Scornful Striker）
+
+{1}{B}　Legendary Creature — Human Noble Ally　2/2
+
+```
+First strike
+Whenever a player casts a noncreature spell, they lose 2 life.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:archfiend_pool　https://scryfall.com/card/tla/109/mai-scornful-striker
+
 ## マナの合流点（Mana Confluence）
 
 　Land
