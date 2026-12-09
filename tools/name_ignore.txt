@@ -45,3 +45,16 @@ Martin Jůza
 UBG
 MTGO
 MTGGoldfish
+MF1
+RD1
+RD4
+RD6
+RD8
+RD9
+RD10
+RD13
+KT1
+PV1
+GV1
+LSV1
+SB
