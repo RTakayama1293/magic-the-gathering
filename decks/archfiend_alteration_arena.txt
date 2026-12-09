@@ -1,0 +1,41 @@
+Deck
+4 Archfiend of the Dross
+3 Metamorphic Alteration
+3 Beseech the Mirror
+4 Bloodtithe Harvester
+3 Ashling, Rekindled
+4 Fable of the Mirror-Breaker
+1 Sheoldred, the Apocalypse
+1 Quantum Riddler
+4 Thoughtseize
+3 Fatal Push
+1 Go for the Throat
+1 Bitter Triumph
+1 Untimely Malfunction
+2 Stock Up
+4 Blood Crypt
+4 Watery Grave
+2 Steam Vents
+2 Sulfurous Springs
+4 Blackcleave Cliffs
+2 Darkslick Shores
+3 Shipwreck Marsh
+1 Hive of the Eye Tyrant
+1 Xander's Lounge
+1 Oscorp Industries
+1 Swamp
+
+Sideboard
+2 Duress
+2 Kaito, Bane of Nightmares
+1 Kolaghan's Command
+1 Negate
+1 Change the Equation
+1 Slaughter Games
+1 Culling Ritual
+1 Go Blank
+1 Unholy Annex
+1 Invoke Despair
+1 Languish
+1 Ashiok, Dream Render
+1 Damping Sphere
