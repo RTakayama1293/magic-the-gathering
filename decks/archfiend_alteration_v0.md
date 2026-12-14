@@ -2,7 +2,7 @@
 
 - 区分: 現行デッキ（メイン使用）
 - ベース: 晴れる屋トライアルTop4のリスト
-- リストの版: v0.2（2026-12-09）。経緯は「変更履歴」の節
+- リストの版: v0.2.1（2026-12-14）。経緯は「変更履歴」の節
 
 ## 勝ち筋
 
@@ -46,10 +46,11 @@
 | v0.1 | 2026-04-22 | 晴れる屋トライアルTop4のリストをもとに確定 | |
 | 最後に使ったリスト | 2026-05（ユーザーが2026-12-09に提示） | メイン: 選別の儀式1と始まりの町2 → 間の悪い故障（Untimely Malfunction）1、黒割れの崖1、闇滑りの岸1。SB: 溶鉄の崩壊1と悪性の疫病1 → 否認（Negate）1と選別の儀式1 | 記録なし |
 | v0.2 | 2026-12-09 | メイン: 致命的な一押し4→3、コラガンの命令1→SB、喉首狙い2→1、食糧補充（Stock Up）+2、苦々しい勝利（Bitter Triumph）+1。SB: 見下す高手、メイ2と未認可霊柩車1 → コラガンの命令1、方程式の改変（Change the Equation）1、殺戮遊戯（Slaughter Games）1 | `notes/archfiend_v0_2_proposal.md`。ユーザーが案を選んだ |
+| v0.2.1 | 2026-12-14 | メイン: 量子の謎かけ屋1 → 致命的な一押し1（致命的な一押し3→4） | v0.2はクリーチャー除去が最後に使ったリストの7枚から5枚に減り、3ターン目までに除去を引く確率が先手70%→57%に下がっていた（超幾何分布の計算）。ユーザーが「コンボに寄りすぎている」と見て、3案から選んだ。食糧補充2は残す |
 
 ## メインデッキ（60）
 
-v0.2（2026-12-09）。Arenaに取り込むリストは `decks/archfiend_alteration_arena.txt`。
+v0.2.1（2026-12-14）。Arenaに取り込むリストは `decks/archfiend_alteration_arena.txt`。
 
 ```
 LANDS (25)
@@ -65,19 +66,18 @@ LANDS (25)
 1 Oscorp Industries
 1 Swamp
 
-CREATURES (13)
+CREATURES (12)
 4 Bloodtithe Harvester
 3 Ashling, Rekindled
 4 Archfiend of the Dross
 1 Sheoldred, the Apocalypse
-1 Quantum Riddler
 
 ENCHANTMENTS / SAGAS (4)
 4 Fable of the Mirror-Breaker
 
-SPELLS (18)
+SPELLS (19)
 4 Thoughtseize
-3 Fatal Push
+4 Fatal Push
 1 Go for the Throat
 1 Bitter Triumph
 1 Untimely Malfunction

@@ -6,9 +6,8 @@ Deck
 3 Ashling, Rekindled
 4 Fable of the Mirror-Breaker
 1 Sheoldred, the Apocalypse
-1 Quantum Riddler
 4 Thoughtseize
-3 Fatal Push
+4 Fatal Push
 1 Go for the Throat
 1 Bitter Triumph
 1 Untimely Malfunction
