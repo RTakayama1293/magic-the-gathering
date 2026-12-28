@@ -1,0 +1,99 @@
+# 4色コントロール v0（スタンダード、赤単対策型）
+
+- 区分: テスト中（`CURRENT_DECKS.md` には未登録）
+- 作成: 2026-12-28。ユーザーが「サイドで赤単をガンメタする4色コントロール」を試すと決めた
+- 土台: 2026-12-07のMTGO Standard Challenge 32で優勝した_EzMud1のリスト（9勝1敗、https://www.mtgo.com/decklist/standard-challenge-32-2026-12-0712860553 ）
+- メイン60枚は土台と同じ。サイドボードは、土台から4枚を火の技の修行（Firebending Lesson）4枚に替えた
+- Arenaに取り込むリストは `decks/4c_control_standard_arena.txt`
+- このサイドボードの75枚は大会で使われたものではなく、下のSBプランとあわせて未検証
+
+## 選んだ理由
+
+MTGpileの30日間の対戦表（2026-12-28時点、https://mtgpile.com/win-matrix?fmt=standard ）で、アゾリウス・モモに58勝41敗、Selesnya Offense（ミケランジェロ型を含む）に14勝5敗。赤単アグロには7勝16敗、緑単上陸には20勝32敗と負け越しているので、サイドボードの枠を使って補う。
+
+## メイン（60）
+
+```
+4 Jeskai Revelation
+4 Inevitable Defeat
+4 Tablet of Discovery
+4 Stock Up
+3 No More Lies
+3 Spell Snare
+2 Consult the Star Charts
+2 Day of Judgment
+2 Fire Magic
+2 Flashback
+2 Sear
+2 Together as One
+4 Great Hall of the Biblioplex
+4 Steam Vents
+3 Sacred Foundry
+2 Gloomlake Verge
+2 Hallowed Fountain
+2 Shattered Sanctum
+1 Cori Mountain Monastery
+1 Godless Shrine
+1 Mistrise Village
+1 Multiversal Passage
+1 Stormcarved Coast
+1 Sunbillow Verge
+1 Sundown Pass
+1 Island
+1 Plains
+```
+
+## サイドボード（15）
+
+```
+4 Firebending Lesson
+2 Beza, the Bounding Spring
+2 Flashfreeze
+2 Day of Judgment
+2 Negate
+2 Strategic Betrayal
+1 Thor, God of Thunder
+```
+
+土台から抜いたのはEmeritus of Ideation 2、Outrageous Robbery 1、炎魔法（Fire Magic）1。Emeritus of IdeationとOutrageous Robberyは遅い対面用なので、4色コントロールのミラーは土台より弱くなる。
+
+### 赤単対策の選び方（テキストと採用枚数に基づく。評価は仮説）
+
+- 1マナの除去を優先した。メインの1マナの除去は炎魔法2枚だけで、相手の1〜2ターン目のクリーチャーに間に合わない。火の技の修行は1マナのインスタントで2点を与える
+- 1マナの除去が後手1ターン目までに手札にある確率は、メインの2枚で25%、サイド後の6枚で59%（60枚から8枚を引く計算。マリガンは含めない）
+- ライフ回復を対策の中心にしない。赤単アグロが使う陽背骨のオオヤマネコ（Sunspine Lynx）は、プレイヤーのライフ回復を止める
+- 打ち消しを増やしすぎない。赤単アグロのサイドの呪詛の壊し屋（Hexing Squelcher、平均1.9枚）は、打ち消されず、ほかの呪文も打ち消されなくする
+- 跳ねる春、ベーザ（Beza, the Bounding Spring）は、負けている状況で4/5の体、魚トークン2体、4点回復、1ドローのうち条件を満たしたものをすべて出す。2月に落ちる
+
+## SBプラン（すべて未検証）
+
+| 相手 | IN | OUT | ねらい |
+|---|---|---|---|
+| 赤単アグロ、イゼット・アグロ | 火の技の修行4、ベーザ2、瞬間凍結（Flashfreeze）2 | フラッシュバック（Flashback）2、力を一つに（Together as One）2、星間航路の助言（Consult the Star Charts）2、ジェスカイの啓示（Jeskai Revelation）2 | 軽い除去で序盤を1対1交換し、ベーザかジェスカイの啓示で逆転する |
+| 緑単上陸 | 火の技の修行4、瞬間凍結2、審判の日（Day of Judgment）2 | 呪文嵌め（Spell Snare）3、フラッシュバック2、力を一つに2、星間航路の助言1 | マナクリーチャーと1〜2マナのクリーチャーを除去し、残りを審判の日で除去する |
+| アゾリウス・モモ | 火の技の修行4、審判の日2 | フラッシュバック2、力を一つに2、呪文嵌め2 | 空飛ぶ友だち、モモ（Momo, Friendly Flier）を1マナで除去する |
+| セレズニア・ミケランジェロ | 火の技の修行4、審判の日2、瞬間凍結2 | フラッシュバック2、力を一つに2、呪文嵌め2、星間航路の助言2 | ミケランジェロとマナクリーチャーを除去し、審判の日で盤面を空にする |
+| ジャンド・サクリファイス | 瞬間凍結2、火の技の修行2、戦略的裏切り（Strategic Betrayal）2 | 審判の日2、フラッシュバック2、力を一つに2 | 2マナのクリーチャーを打ち消すか除去し、墓地を追放する |
+| リアニメイト | 戦略的裏切り2、否認（Negate）2 | 炎魔法2、審判の日2 | 墓地を追放し、除去とドローで長期戦にする |
+| 4色コントロール、アゾリウス・コントロール | 否認2、雷神、ソー（Thor, God of Thunder）1 | 審判の日2、炎魔法1 | ジェスカイの啓示を打ち消す。相手が除去を抜いていればソーで攻撃する |
+
+## 赤単アグロ戦のプレイ（仮説）
+
+- 陽背骨のオオヤマネコは、出たときに基本でない土地の枚数だけダメージを与える。土地26枚のうち24枚が基本でないので、4ターン目に4点前後を受ける。瞬間凍結と喝破（No More Lies）は、このカードのために残す
+- 火の技の修行は、キッカーで5点を与えられるので、終盤は5/4の陽背骨のオオヤマネコも除去できる
+- 蒸気孔（Steam Vents）などのショックランドは、1ターン目に使う呪文がなければタップインで出し、ライフを残す
+
+## 2027-02-02のローテーション
+
+落ちるのはメインの喝破3、グルームレイクの境界（Gloomlake Verge）2と、サイドのベーザ2の計7枚。
+
+- 喝破の代わりの候補: 対抗刻彫（Countersculpt）、我らは断じて許さぬ！（We Say Thee Nay!）
+- ベーザの代わりの候補: 絶望的批評（Terminal Criticism）。{1}{B}のインスタントで、青か赤のクリーチャーを破壊し1点回復する。モモの量子の謎かけ屋（Quantum Riddler）も破壊できる
+
+## 必要なカード
+
+2月以降も残る分は神話レア5（ジェスカイの啓示4、ソー1）、レア36、アンコモン19、コモン6。落ちる分は喝破3、グルームレイクの境界2、ベーザ2（神話レア）。蒸気孔のうち2枚は、Archfiend Alterationのリストに入っている。
+
+## 続けるかの判断
+
+ランク戦のBo3で20マッチ使い、赤いデッキに当たった割合と、赤いデッキとの勝敗を記録する。20マッチの間はリストを変えない。赤いデッキが4マッチ以上で、そのうち1勝以下なら、別のデッキに替えるかを相談する。20マッチでは勝率の幅が±20ポイントほどあるので、全体の勝率は目安として扱う。
