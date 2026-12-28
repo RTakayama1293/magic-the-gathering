@@ -82,6 +82,7 @@ Claudeの戦略の価値判断（どのカードが強い・弱い、どの対�
 | 想起スキャム軸の分析 | `guides/scam_axis_analysis.md` |
 | パイオニア全体のTier・アーキタイプ・禁止履歴 | `meta/pioneer_knowledge_base.md`（2026-02時点。禁止履歴はその後コーリ鋼の短刀が追加された） |
 | 最新のメタゲーム | `meta/2026-12_metagame.md`（2026-11-30の禁止改定の後） |
+| スタンダードのメタゲーム（賞金イベント用。2027-02-02のローテーションの影響を含む） | `meta/2026-12_standard_metagame.md`（集計は `tools/standard_meta.py`） |
 | 2026年10月のメタゲーム | `meta/2026-10_metagame.md` |
 | 2026年2月のメタゲーム分析 | `meta/2026-02_metagame.md` |
 | カードテキストと日本語名 | `oracle/cards.csv`（機械用）、`oracle/cards.md`（人が読む版） |
