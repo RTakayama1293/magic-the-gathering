@@ -1,17 +1,69 @@
-# 4色コントロール v0（スタンダード、赤単対策型）
+# 4色コントロール（スタンダード）
 
+- 使用中のリスト: 下の「優勝リスト」。2026-12-28にユーザーが、まず勝っているリストをそのまま使うと決めた。赤単対策型はその後の候補として残す
 - 区分: テスト中（`CURRENT_DECKS.md` には未登録）
 - 作成: 2026-12-28。ユーザーが「サイドで赤単をガンメタする4色コントロール」を試すと決めた
-- 土台: 2026-12-07のMTGO Standard Challenge 32で優勝した_EzMud1のリスト（9勝1敗、https://www.mtgo.com/decklist/standard-challenge-32-2026-12-0712860553 ）
-- メイン60枚は土台と同じ。サイドボードは、土台から4枚を火の技の修行（Firebending Lesson）4枚に替えた
-- Arenaに取り込むリストは `decks/4c_control_standard_arena.txt`
-- このサイドボードの75枚は大会で使われたものではなく、下のSBプランとあわせて未検証
+- 赤単対策型の土台: 2026-12-07のMTGO Standard Challenge 32で優勝した_EzMud1のリスト（9勝1敗、https://www.mtgo.com/decklist/standard-challenge-32-2026-12-0712860553 ）
+- 赤単対策型のメイン60枚は土台と同じ。サイドボードは、土台から4枚を火の技の修行（Firebending Lesson）4枚に替えた
+- Arenaに取り込むリストは、優勝リストが `decks/4c_control_standard_arena.txt`、赤単対策型が `decks/4c_control_standard_antired_arena.txt`
+- 赤単対策型の75枚は大会で使われたものではなく、下のSBプランとあわせて未検証
+
+## 優勝リスト（使用中）
+
+Venom01が2026-12-06と12-11、Rarianが12-12のMTGO Standard Challengeで、同じ75枚を使って優勝した（3回とも8勝1敗。https://www.mtgo.com/decklist/standard-challenge-32-2026-12-1112861736 ほか）。
+
+```
+4 Jeskai Revelation
+4 Inevitable Defeat
+4 Tablet of Discovery
+4 Stock Up
+3 No More Lies
+1 Spell Snare
+2 Consult the Star Charts
+2 Day of Judgment
+2 Fire Magic
+2 Flashback
+2 Sear
+2 Together as One
+2 Twinned Vision
+4 Great Hall of the Biblioplex
+4 Steam Vents
+3 Sacred Foundry
+2 Gloomlake Verge
+2 Hallowed Fountain
+2 Shattered Sanctum
+1 Cori Mountain Monastery
+1 Godless Shrine
+1 Mistrise Village
+1 Multiversal Passage
+1 Stormcarved Coast
+1 Sunbillow Verge
+1 Sundown Pass
+1 Island
+1 Plains
+```
+
+サイドボード:
+
+```
+2 Day of Judgment
+2 Emeritus of Ideation
+2 Flashfreeze
+2 Negate
+2 Spell Snare
+2 Strategic Betrayal
+1 Fire Magic
+1 Outrageous Robbery
+1 Thor, God of Thunder
+```
+
+赤いアグロへのSBプラン（BaseMTGの解説をもとにした案、https://www.basemtg.com/blog/4c-control-standard-deck-guide ）: IN 瞬間凍結2、呪文嵌め2、炎魔法1。OUT フラッシュバック2、Twinned Vision 2、力を一つに1。
 
 ## 選んだ理由
 
 MTGpileの30日間の対戦表（2026-12-28時点、https://mtgpile.com/win-matrix?fmt=standard ）で、アゾリウス・モモに58勝41敗、Selesnya Offense（ミケランジェロ型を含む）に14勝5敗。赤単アグロには7勝16敗、緑単上陸には20勝32敗と負け越しているので、サイドボードの枠を使って補う。
 
-## メイン（60）
+## 赤単対策型のメイン（60、未使用）
 
 ```
 4 Jeskai Revelation
@@ -43,7 +95,7 @@ MTGpileの30日間の対戦表（2026-12-28時点、https://mtgpile.com/win-matr
 1 Plains
 ```
 
-## サイドボード（15）
+## 赤単対策型のサイドボード（15、未使用）
 
 ```
 4 Firebending Lesson
@@ -65,7 +117,7 @@ MTGpileの30日間の対戦表（2026-12-28時点、https://mtgpile.com/win-matr
 - 打ち消しを増やしすぎない。赤単アグロのサイドの呪詛の壊し屋（Hexing Squelcher、平均1.9枚）は、打ち消されず、ほかの呪文も打ち消されなくする
 - 跳ねる春、ベーザ（Beza, the Bounding Spring）は、負けている状況で4/5の体、魚トークン2体、4点回復、1ドローのうち条件を満たしたものをすべて出す。2月に落ちる
 
-## SBプラン（すべて未検証）
+## 赤単対策型のSBプラン（すべて未検証）
 
 | 相手 | IN | OUT | ねらい |
 |---|---|---|---|
@@ -85,12 +137,14 @@ MTGpileの30日間の対戦表（2026-12-28時点、https://mtgpile.com/win-matr
 
 ## 2027-02-02のローテーション
 
-落ちるのはメインの喝破3、グルームレイクの境界（Gloomlake Verge）2と、サイドのベーザ2の計7枚。
+優勝リストで落ちるのは、喝破3、グルームレイクの境界2、サイドのOutrageous Robbery 1の計6枚。赤単対策型で落ちるのはメインの喝破3、グルームレイクの境界（Gloomlake Verge）2と、サイドのベーザ2の計7枚。
 
 - 喝破の代わりの候補: 対抗刻彫（Countersculpt）、我らは断じて許さぬ！（We Say Thee Nay!）
 - ベーザの代わりの候補: 絶望的批評（Terminal Criticism）。{1}{B}のインスタントで、青か赤のクリーチャーを破壊し1点回復する。モモの量子の謎かけ屋（Quantum Riddler）も破壊できる
 
 ## 必要なカード
+
+優勝リストで2月以降も残る分は神話レア7（ジェスカイの啓示4、Emeritus of Ideation 2、ソー1）、レア36。以下は赤単対策型の枚数。
 
 2月以降も残る分は神話レア5（ジェスカイの啓示4、ソー1）、レア36、アンコモン19、コモン6。落ちる分は喝破3、グルームレイクの境界2、ベーザ2（神話レア）。蒸気孔のうち2枚は、Archfiend Alterationのリストに入っている。
 
