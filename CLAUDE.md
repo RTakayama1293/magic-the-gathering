@@ -114,7 +114,8 @@ Soulflayer（魂剥ぎ）V3〜V8時代のデッキリスト・設計メモ・旧
 ### DBの書き方の決まり
 
 - タイトル: `vs [相手デッキ名]①②③…`。同じ相手デッキとの何戦目かを丸数字で付ける。番号は相手名で `notion-search` して既存件数を数えて決める
-- 使用デッキ: Selectプロパティ `使用デッキ`（Archfiend Alteration / Soulflayer）に入れる
+- 使用デッキ: Selectプロパティ `使用デッキ`（Archfiend Alteration / Soulflayer / 4色コントロール（スタンダード））に入れる
+- スタンダードの試合: 同じDBに通し番号で登録し、タイトルの丸数字の後に「（スタンダード）」を付ける。丸数字はスタンダードの試合だけで①から数える（2026-12-29、ユーザーの了承）
 - Opponent: Selectプロパティ。選択肢を追加するときは、既存の選択肢をすべて書き直して渡す（一部だけ渡すと既存の選択肢が消える）。新しい対面は選択肢を追加するか「その他」で登録する
 - 日付: `date:Date:start` と `date:Date:is_datetime: 0` を使う
 - SB Depth: Archfiend Alterationの試合では使っていない
