@@ -70,6 +70,7 @@ Claudeの戦略の価値判断（どのカードが強い・弱い、どの対�
 | 現行デッキの一覧 | `CURRENT_DECKS.md` |
 | Archfiend Alterationのリスト・SBプラン・対面傾向 | `decks/archfiend_alteration_v0.md` |
 | 魂剥ぎV8（リビエン型）のリスト・SBプラン | `decks/soulflayer_v8.md`（Arenaに取り込むリストは `decks/soulflayer_v8_arena.txt`） |
+| スタンダードの4色コントロール（テスト中）のリスト・SBプラン | `decks/4c_control_standard_v0.md`（Arenaに取り込むリストは、使用中の優勝リストが `decks/4c_control_standard_arena.txt`、瞬間凍結を4枚にした調整案が `decks/4c_control_standard_flashfreeze_arena.txt`、赤単対策型が `decks/4c_control_standard_antired_arena.txt`） |
 | 魂剥ぎV8の構築案、役割別の候補カード、妨害と対面別の計算 | `notes/soulflayer_v8_proposal.md`、`notes/soulflayer_v8_card_pool.md`、`notes/soulflayer_v8_interaction_sim.md`、`notes/soulflayer_v8_matchup_sim.md`（計算は `tools/soulflayer_v8_sim.py`、`tools/v8_build_sim.py`、`tools/v8_interaction_sim.py`、`tools/v8_golgari_sim.py`、`tools/v8_unfair_sim.py`、`tools/v8_outlet_sim.py`） |
 | 判断基準（根拠の重み、試合数と結論の強さ、層ごとの基準） | `notes/decision_criteria.md`（デッキ選択・構築・SB・振り返りの前に読む） |
 | 判断の層ごとの知見（全層を1ファイルに集約。「使える知見」と「アーカイブ」に分け、出典一覧付き） | `notes/knowledge_layers.md`（デッキ選択・構築・SB・対戦の振り返りの前に読む） |
@@ -82,6 +83,7 @@ Claudeの戦略の価値判断（どのカードが強い・弱い、どの対�
 | 想起スキャム軸の分析 | `guides/scam_axis_analysis.md` |
 | パイオニア全体のTier・アーキタイプ・禁止履歴 | `meta/pioneer_knowledge_base.md`（2026-02時点。禁止履歴はその後コーリ鋼の短刀が追加された） |
 | 最新のメタゲーム | `meta/2026-12_metagame.md`（2026-11-30の禁止改定の後） |
+| スタンダードのメタゲーム（賞金イベント用。2027-02-02のローテーションの影響を含む） | `meta/2026-12_standard_metagame.md`（集計は `tools/standard_meta.py`） |
 | 2026年10月のメタゲーム | `meta/2026-10_metagame.md` |
 | 2026年2月のメタゲーム分析 | `meta/2026-02_metagame.md` |
 | カードテキストと日本語名 | `oracle/cards.csv`（機械用）、`oracle/cards.md`（人が読む版） |
@@ -105,14 +107,15 @@ Soulflayer（魂剥ぎ）V3〜V8時代のデッキリスト・設計メモ・旧
 
 1. ユーザーは略称（カードのあだ名、盤面の省略記法）で報告してくる。ゲーム展開を復元し、戦略上のミスを指摘する
 2. 負けを「構造的な負け」「プレイミス」「上振れ・下振れ（分散）」の3つに分類する
-3. 分析の内容をユーザーが確認してから登録する
+3. 分析の内容をユーザーが確認してから登録する。ただし、相手のアーキタイプが明確な試合は、確認を待たずに登録してよい（2026-12-30、ユーザーの了承）。アーキタイプが不明確なときは、登録前にユーザーに確かめる。検証担当による登録前の照合はどちらの場合も行う
 4. 登録前にDBを検索してMatch #の最新値を取り、+1する。Match #はSoulflayer時代から通し番号で、デッキを変えてもリセットしない（2026-10-31時点の最新は#113。2026-06〜10は休止）
 5. ページ本文は `guides/match_log_entry_guide.md` のテンプレートに従う
 
 ### DBの書き方の決まり
 
 - タイトル: `vs [相手デッキ名]①②③…`。同じ相手デッキとの何戦目かを丸数字で付ける。番号は相手名で `notion-search` して既存件数を数えて決める
-- 使用デッキ: Selectプロパティ `使用デッキ`（Archfiend Alteration / Soulflayer）に入れる
+- 使用デッキ: Selectプロパティ `使用デッキ`（Archfiend Alteration / Soulflayer / 4色コントロール（スタンダード））に入れる
+- スタンダードの試合: 同じDBに通し番号で登録し、タイトルの丸数字の後に「（スタンダード）」を付ける。丸数字はスタンダードの試合だけで①から数える（2026-12-29、ユーザーの了承）
 - Opponent: Selectプロパティ。選択肢を追加するときは、既存の選択肢をすべて書き直して渡す（一部だけ渡すと既存の選択肢が消える）。新しい対面は選択肢を追加するか「その他」で登録する
 - 日付: `date:Date:start` と `date:Date:is_datetime: 0` を使う
 - SB Depth: Archfiend Alterationの試合では使っていない

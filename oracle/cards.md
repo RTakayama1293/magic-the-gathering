@@ -1,6 +1,6 @@
 # カードテキスト一覧
 
-`tools/fetch_oracle.py` が Scryfall から 2026-12-07 に取得した。手で編集しない（次の実行で上書きされる）。
+`tools/fetch_oracle.py` が Scryfall から 2026-12-29 に取得した。手で編集しない（次の実行で上書きされる）。
 日本語名が空欄のカードは日本語版の印刷が無い。カード名を書くときは英語名だけを使う。
 
 ## 素早き救済者、アン // 大海の憤怒、アンとラー（Aang, Swift Savior // Aang and La, Ocean's Fury）
@@ -50,7 +50,7 @@ Choose one —
 • Destroy target artifact.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:izzet_phoenix;list:opponents　https://scryfall.com/card/trc/449/abrade
+Pioneer: legal / Arena収録: yes　出どころ: list:izzet_phoenix;list:opponents　https://scryfall.com/card/soc/234/abrade
 
 ## 突然の衰微（Abrupt Decay）
 
@@ -332,7 +332,7 @@ Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0�
 When Beza enters, create a Treasure token if an opponent controls more lands than you. You gain 4 life if an opponent has more life than you. Create two 1/1 blue Fish creature tokens if an opponent controls more creatures than you. Draw a card if an opponent has more cards in hand than you.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/blb/2/beza-the-bounding-spring
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:opponents;list:standard_4c_control　https://scryfall.com/card/blb/2/beza-the-bounding-spring
 
 ## 胆汁病（Bile Blight）
 
@@ -344,6 +344,17 @@ Target creature and all other creatures with the same name as that creature get 
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/bng/61/bile-blight
 
+## 生体工学の専門家（Biotech Specialist）
+
+{R}{G}　Creature — Insect Scientist　1/3
+
+```
+When this creature enters, create a Lander token. (It's an artifact with "{2}, {T}, Sacrifice this token: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.")
+Whenever you sacrifice an artifact, this creature deals 2 damage to target opponent.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/eoe/214/biotech-specialist
+
 ## 苦々しい勝利（Bitter Triumph）
 
 {1}{B}　Instant
@@ -353,7 +364,7 @@ As an additional cost to cast this spell, discard a card or pay 3 life.
 Destroy target creature or planeswalker.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: deck:soulflayer_v8;list:soulflayer_v6;list:soulflayer_v8　https://scryfall.com/card/trc/445/bitter-triumph
+Pioneer: legal / Arena収録: yes　出どころ: deck:soulflayer_v8;list:soulflayer_v6;list:soulflayer_v8　https://scryfall.com/card/tdc/173/bitter-triumph
 
 ## 黒割れの崖（Blackcleave Cliffs）
 
@@ -408,7 +419,7 @@ This land enters tapped unless you control two or fewer other lands.
 {T}: Add {B} or {G}.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: deck:soulflayer_v8;list:soulflayer_v8　https://scryfall.com/card/otj/266/blooming-marsh
+Pioneer: legal / Arena収録: yes　出どころ: deck:soulflayer_v8;list:meta_2026-12_standard;list:soulflayer_v8　https://scryfall.com/card/otj/266/blooming-marsh
 
 ## ブーメランの基礎（Boomerang Basics）
 
@@ -500,6 +511,19 @@ Flashback {3}{W}{B} (You may cast this card from your graveyard for its flashbac
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/mid/213/cant-stay-away
 
+## ジェイムズ・T・カーク船長（Captain James T. Kirk）
+
+{2}{R}　Legendary Creature — Human Officer　2/2
+
+```
+Whenever Captain Kirk enters or attacks, choose one. If you have no cards in hand, choose one or more instead.
+• Discard a card, then draw a card.
+• Create a 1/1 red Officer creature token.
+• Creatures you control get +1/+0 until end of turn.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:standard_4c_control　https://scryfall.com/card/trk/142/captain-james-t-kirk
+
 ## 殺戮の暴君（Carnage Tyrant）
 
 {4}{G}{G}　Creature — Dinosaur　7/6
@@ -568,6 +592,17 @@ Choose one or more —
 
 Pioneer: legal / Arena収録: yes　出どころ: deck:soulflayer_v8;list:soulflayer_v8_pool　https://scryfall.com/card/inr/101/collective-brutality
 
+## 彩嵐の雄馬（Colorstorm Stallion）
+
+{1}{U}{R}　Creature — Elemental Horse　3/3
+
+```
+Ward {1}, haste
+Opus — Whenever you cast an instant or sorcery spell, this creature gets +1/+1 until end of turn. If five or more mana was spent to cast that spell, create a token that's a copy of this creature.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:standard_4c_control　https://scryfall.com/card/sos/180/colorstorm-stallion
+
 ## 爆裂の技（Combustion Technique）
 
 {1}{R}　Instant — Lesson
@@ -622,6 +657,29 @@ Draw a card.
 
 Pioneer: legal / Arena収録: yes　出どころ: list:izzet_phoenix　https://scryfall.com/card/tle/157/consider
 
+## 星間航路の助言（Consult the Star Charts）
+
+{1}{U}　Instant
+
+```
+Kicker {1}{U} (You may pay an additional {1}{U} as you cast this spell.)
+Look at the top X cards of your library, where X is the number of lands you control. Put one of those cards into your hand. If this spell was kicked, put two of those cards into your hand instead. Put the rest on the bottom of your library in a random order.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:standard_4c_control　https://scryfall.com/card/eoe/51/consult-the-star-charts
+
+## コーリ山の僧院（Cori Mountain Monastery）
+
+　Land
+
+```
+This land enters tapped unless you control a Plains or an Island.
+{T}: Add {R}.
+{3}{R}, {T}: Exile the top card of your library. Until the end of your next turn, you may play that card.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:standard_4c_control　https://scryfall.com/card/tdm/252/cori-mountain-monastery
+
 ## コーリ鋼の短刀（Cori-Steel Cutter）
 
 {1}{R}　Artifact — Equipment
@@ -644,6 +702,17 @@ At the beginning of combat on your turn, other Spiders you control gain flying, 
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8　https://scryfall.com/card/spm/127/cosmic-spider-man
+
+## 対抗刻彫（Countersculpt）
+
+{U}{U}　Instant
+
+```
+As an additional cost to cast this spell, behold a Jace or pay {1}. (To behold a Jace, choose a Jace you control or reveal a Jace card from your hand.)
+Counter target spell. Empower Jace 1. (Put a loyalty counter on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with "[−1]: Surveil 1" and "[−3]: Draw a card.")
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:standard_4c_control　https://scryfall.com/card/fra/25/countersculpt
 
 ## 選別の儀式（Culling Ritual）
 
@@ -730,6 +799,27 @@ This land enters tapped unless you control two or fewer other lands.
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;deck:soulflayer_v8;list:soulflayer_v6;list:soulflayer_v8　https://scryfall.com/card/otc/281/darkslick-shores
+
+## 審判の日（Day of Judgment）
+
+{2}{W}{W}　Sorcery
+
+```
+Destroy all creatures.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:standard_4c_control　https://scryfall.com/card/fdn/140/day-of-judgment
+
+## 白昼夢（Daydream）
+
+{W}　Sorcery
+
+```
+Exile target creature you control, then return that card to the battlefield under its owner's control with a +1/+1 counter on it.
+Flashback {2}{W} (You may cast this card from your graveyard for its flashback cost. Then exile it.)
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/sos/9/daydream
 
 ## 死に至る醸造（Deadly Brew）
 
@@ -908,6 +998,17 @@ Target opponent reveals their hand. You choose a noncreature, nonland card from 
 
 Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;list:soulflayer_v6;list:soulflayer_v8　https://scryfall.com/card/fdn/606/duress
 
+## 土のベンダーの位に至る（Earthbender Ascension）
+
+{2}{G}　Enchantment
+
+```
+When this enchantment enters, earthbend 2. Then search your library for a basic land card, put it onto the battlefield tapped, then shuffle.
+Landfall — Whenever a land you control enters, put a quest counter on this enchantment. When you do, if it has four or more quest counters on it, put a +1/+1 counter on target creature you control. It gains trample until end of turn.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:standard_4c_control　https://scryfall.com/card/tla/175/earthbender-ascension
+
 ## ピラニアによる摂食（Eaten by Piranhas）
 
 {1}{U}　Enchantment — Aura
@@ -931,6 +1032,16 @@ Channel — {2}{W}, Discard this card: It deals 4 damage to target attacking or 
 
 Pioneer: legal / Arena収録: yes　出どころ: list:referenced　https://scryfall.com/card/neo/268/eiganjo-seat-of-the-empire
 
+## エルフの小道（Elven Passage）
+
+　Land
+
+```
+{T}, Pay 1 life, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle. You may behold an Elf. If you do, untap that land. (To behold an Elf, choose an Elf you control or reveal an Elf card from your hand.)
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/hob/181/elven-passage
+
 ## 熾火心の挑戦者（Emberheart Challenger）
 
 {1}{R}　Creature — Mouse Warrior　2/2
@@ -941,7 +1052,7 @@ Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until e
 Valiant — Whenever this creature becomes the target of a spell or ability you control for the first time each turn, exile the top card of your library. Until end of turn, you may play that card.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/blb/133/emberheart-challenger
+Pioneer: legal / Arena収録: yes　出どころ: list:opponents;list:standard_4c_control　https://scryfall.com/card/blb/133/emberheart-challenger
 
 ## 出現の根本原理（Emergent Ultimatum）
 
@@ -1041,6 +1152,17 @@ Destroy target creature or planeswalker. Its controller may search their library
 
 Pioneer: legal / Arena収録: yes　出どころ: list:sos_candidates　https://scryfall.com/card/sos/15/erode
 
+## 脱出トンネル（Escape Tunnel）
+
+　Land
+
+```
+{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.
+{T}, Sacrifice this land: Target creature with power 2 or less can't be blocked this turn.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/tmt/184/escape-tunnel
+
 ## エシカの戦車（Esika's Chariot）
 
 {3}{G}　Legendary Artifact — Vehicle　4/4
@@ -1078,6 +1200,16 @@ Reflection of Kiki-Jiki: {1}, {T}: Create a token that's a copy of another targe
 
 Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;list:soulflayer_v8;list:soulflayer_v8_pool　https://scryfall.com/card/neo/141/fable-of-the-mirror-breaker-reflection-of-kiki-jiki
 
+## 寓話の小道（Fabled Passage）
+
+　Land
+
+```
+{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle. Then if you control four or more lands, untap that land.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/frc/71/fabled-passage
+
 ## 信仰の繕い（Faithful Mending）
 
 {W}{U}　Instant
@@ -1087,7 +1219,7 @@ You gain 2 life, draw two cards, then discard two cards.
 Flashback {1}{W}{U} (You may cast this card from your graveyard for its flashback cost. Then exile it.)
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v6　https://scryfall.com/card/trc/473/faithful-mending
+Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v6　https://scryfall.com/card/mid/221/faithful-mending
 
 ## 告別（Farewell）
 
@@ -1156,6 +1288,19 @@ Search your library for two cards. Put one into your hand and the other into you
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/cmm/160/final-parting
 
+## 炎魔法（Fire Magic）
+
+{R}　Instant
+
+```
+Tiered (Choose one additional cost.)
+• Fire — {0} — Fire Magic deals 1 damage to each creature.
+• Fira — {2} — Fire Magic deals 2 damage to each creature.
+• Firaga — {5} — Fire Magic deals 3 damage to each creature.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:standard_4c_control　https://scryfall.com/card/fin/136/fire-magic
+
 ## 火の技の修行（Firebending Lesson）
 
 {R}　Instant — Lesson
@@ -1165,7 +1310,7 @@ Kicker {4} (You may pay an additional {4} as you cast this spell.)
 Firebending Lesson deals 2 damage to target creature. If this spell was kicked, it deals 5 damage to that creature instead.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12;list:opponents　https://scryfall.com/card/tla/138/firebending-lesson
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:meta_2026-12;list:opponents;list:standard_4c_control　https://scryfall.com/card/tla/138/firebending-lesson
 
 ## フラッシュバック（Flashback）
 
@@ -1175,7 +1320,17 @@ Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12;list:opponen
 Target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost. (You may cast that card from your graveyard for its flashback cost. Then exile it.)
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:izzet_phoenix　https://scryfall.com/card/sos/115/flashback
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:izzet_phoenix;list:standard_4c_control　https://scryfall.com/card/sos/115/flashback
+
+## 瞬間凍結（Flashfreeze）
+
+{1}{U}　Instant
+
+```
+Counter target red or green spell.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:standard_4c_control　https://scryfall.com/card/fdn/590/flashfreeze
 
 ## 束の間の霊魂（Fleeting Spirit）
 
@@ -1187,6 +1342,17 @@ Discard a card: Exile this creature. Return it to the battlefield under its owne
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/vow/14/fleeting-spirit
+
+## フラッドファームの境界（Floodfarm Verge）
+
+　Land
+
+```
+{T}: Add {W}.
+{T}: Add {U}. Activate only if you control a Plains or an Island.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/dsk/259/floodfarm-verge
 
 ## 没頭（Flow State）
 
@@ -1274,6 +1440,17 @@ Hexproof (This creature can't be the target of spells or abilities your opponent
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/m14/176/gladecover-scout
 
+## グルームレイクの境界（Gloomlake Verge）
+
+　Land
+
+```
+{T}: Add {U}.
+{T}: Add {B}. Activate only if you control an Island or a Swamp.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:meta_2026-12_standard;list:standard_4c_control　https://scryfall.com/card/dsk/260/gloomlake-verge
+
 ## 栄光ある腐朽（Glorious Decay）
 
 {1}{G}　Instant
@@ -1316,7 +1493,7 @@ Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0�
 As this land enters, you may pay 2 life. If you don't, it enters tapped.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v6　https://scryfall.com/card/trk/285/godless-shrine
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:soulflayer_v6;list:standard_4c_control　https://scryfall.com/card/trk/285/godless-shrine
 
 ## 墓掘りの檻（Grafdigger's Cage）
 
@@ -1390,6 +1567,28 @@ At the beginning of combat on your turn, return target Vehicle card from your gr
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents;list:soulflayer_v8_pool　https://scryfall.com/card/neo/220/greasefang-okiba-boss
 
+## 大図書棟の大ホール（Great Hall of the Biblioplex）
+
+　Land
+
+```
+{T}: Add {C}.
+{T}, Pay 1 life: Add one mana of any color. Spend this mana only to cast an instant or sorcery spell.
+{5}: If this land isn't a creature, it becomes a 2/4 Wizard creature with "Whenever you cast an instant or sorcery spell, this creature gets +1/+0 until end of turn." It's still a land.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:standard_4c_control　https://scryfall.com/card/sos/257/great-hall-of-the-biblioplex
+
+## 強欲な掠め盗り（Greedy Freebooter）
+
+{B}　Creature — Human Pirate　1/1
+
+```
+When this creature dies, scry 1 and create a Treasure token. (To scry 1, look at the top card of your library. You may put that card on the bottom. A Treasure token is an artifact with "{T}, Sacrifice this token: Add one mana of any color.")
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/lci/109/greedy-freebooter
+
 ## 忌まわしい回収（Grisly Salvage）
 
 {B}{G}　Instant
@@ -1431,7 +1630,7 @@ Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　http
 As this land enters, you may pay 2 life. If you don't, it enters tapped.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v6　https://scryfall.com/card/trk/286/hallowed-fountain
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:soulflayer_v6;list:standard_4c_control　https://scryfall.com/card/trk/286/hallowed-fountain
 
 ## 神聖なる月光（Hallowed Moonlight）
 
@@ -1453,6 +1652,18 @@ If one or more +1/+1 counters would be put on a creature you control, that many 
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/soc/272/hardened-scales
+
+## Hearth Elemental // 火おこしの天才（Hearth Elemental // Stoke Genius）
+
+{5}{R} // {1}{R}　Creature — Elemental // Sorcery — Adventure　4/5
+
+```
+Hearth Elemental: This spell costs {X} less to cast, where X is the number of cards in your graveyard that are instant cards, sorcery cards, and/or have an Adventure.
+//
+Stoke Genius: Discard your hand, then draw two cards. (Then exile this card. You may cast the creature later from exile.)
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/woe/136/hearth-elemental-stoke-genius
 
 ## 無情な行動（Heartless Act）
 
@@ -1502,6 +1713,19 @@ Whenever this creature is dealt damage, you may search your library for up to th
 
 Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-10　https://scryfall.com/card/fra/106/hexhaven-invigorator
 
+## 呪詛の壊し屋（Hexing Squelcher）
+
+{1}{R}　Creature — Goblin Sorcerer　2/2
+
+```
+This spell can't be countered.
+Ward—Pay 2 life.
+Spells you control can't be countered.
+Other creatures you control have "Ward—Pay 2 life."
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:standard_4c_control　https://scryfall.com/card/ecl/145/hexing-squelcher
+
 ## 見えざる糸（Hidden Strings）
 
 {1}{U}　Sorcery
@@ -1523,6 +1747,17 @@ Each player can't cast more than one spell each turn.
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/otj/15/high-noon
+
+## 雇われ爪（Hired Claw）
+
+{R}　Creature — Lizard Mercenary　1/2
+
+```
+Whenever you attack with one or more Lizards, this creature deals 1 damage to target opponent.
+{1}{R}: Put a +1/+1 counter on this creature. Activate only if an opponent lost life this turn and only once each turn.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:standard_4c_control　https://scryfall.com/card/blb/140/hired-claw
 
 ## 目玉の暴君の住処（Hive of the Eye Tyrant）
 
@@ -1547,6 +1782,29 @@ Learn. (You may reveal a Lesson card you own from outside the game and put it in
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/stx/73/hunt-for-specimens
 
+## ハッシュウッドの境界（Hushwood Verge）
+
+　Land
+
+```
+{T}: Add {G}.
+{T}: Add {W}. Activate only if you control a Forest or a Plains.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/dsk/261/hushwood-verge
+
+## 氷耕しの探検家（Icetill Explorer）
+
+{2}{G}{G}　Creature — Insect Scout　2/4
+
+```
+You may play an additional land on each of your turns.
+You may play lands from your graveyard.
+Landfall — Whenever a land you control enters, mill a card.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/eoe/192/icetill-explorer
+
 ## 不屈の独創力（Indomitable Creativity）
 
 {X}{R}{R}{R}　Sorcery
@@ -1556,6 +1814,17 @@ Destroy X target artifacts and/or creatures. For each permanent destroyed this w
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/aer/85/indomitable-creativity
+
+## 不可避の敗北（Inevitable Defeat）
+
+{1}{R}{W}{B}　Instant
+
+```
+This spell can't be countered.
+Exile target nonland permanent. Its controller loses 3 life and you gain 3 life.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:standard_4c_control　https://scryfall.com/card/tdm/194/inevitable-defeat
 
 ## 洪水の大口へ（Into the Flood Maw）
 
@@ -1609,7 +1878,7 @@ Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryf
 ({T}: Add {U}.)
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: deck:soulflayer_v8;list:soulflayer_v8_pool　https://scryfall.com/card/mdd/294/island
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;deck:soulflayer_v8;list:soulflayer_v8_pool　https://scryfall.com/card/mdd/294/island
 
 ## 飲めば潤う！（It'll Quench Ya!）
 
@@ -1666,6 +1935,16 @@ Whenever you cast a noncreature spell, you may draw a card. If you do, discard a
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/2x2/231/jeskai-ascendancy
+
+## ジェスカイの啓示（Jeskai Revelation）
+
+{4}{U}{R}{W}　Instant
+
+```
+Return target spell or permanent to its owner's hand. Jeskai Revelation deals 4 damage to any target. Create two 1/1 white Monk creature tokens with prowess. Draw two cards. You gain 4 life.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:meta_2026-12_standard;list:standard_4c_control　https://scryfall.com/card/tdm/196/jeskai-revelation
 
 ## 悪夢滅ぼし、魁渡（Kaito, Bane of Nightmares）
 
@@ -1814,6 +2093,17 @@ Whenever a player casts their second spell each turn, this creature connives. (D
 
 Pioneer: legal / Arena収録: yes　出どころ: list:izzet_phoenix;list:opponents　https://scryfall.com/card/snc/46/ledger-shredder
 
+## 残響の力線（Leyline of Resonance）
+
+{2}{R}{R}　Enchantment
+
+```
+If this card is in your opening hand, you may begin the game with it on the battlefield.
+Whenever you cast an instant or sorcery spell that targets only a single creature you control, copy that spell. You may choose new targets for the copy.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:standard_4c_control　https://scryfall.com/card/dsk/143/leyline-of-resonance
+
 ## 虚空の力線（Leyline of the Void）
 
 {2}{B}{B}　Enchantment
@@ -1893,7 +2183,7 @@ Spree (Choose one or more additional costs.)
 + {2} — Return up to two creature cards with total mana value 4 or less from your graveyard to the battlefield.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8　https://scryfall.com/card/otj/93/lively-dirge
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard;list:soulflayer_v8　https://scryfall.com/card/otj/93/lively-dirge
 
 ## ラノワールのエルフ（Llanowar Elves）
 
@@ -2040,6 +2330,17 @@ Enchanted creature is a copy of the chosen creature.
 
 Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0　https://scryfall.com/card/m19/60/metamorphic-alteration
 
+## ぶっとび全開、ミケランジェロ（Michelangelo, Weirdness to 11）
+
+{1}{G}　Legendary Creature — Mutant Ninja Turtle　1/1
+
+```
+When Michelangelo enters, create a Mutagen token. (It's an artifact with "{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery.")
+If one or more +1/+1 counters would be put on a creature you control, that many plus one +1/+1 counters are put on it instead.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/tmt/121/michelangelo-weirdness-to-11
+
 ## 真夜中の耕作（Midnight Tilling）
 
 {1}{G}　Instant
@@ -2049,6 +2350,17 @@ Mill four cards, then you may return a permanent card from among them to your ha
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8;list:soulflayer_v8_pool　https://scryfall.com/card/ecl/182/midnight-tilling
+
+## 強靭形態の調和者（Mightform Harmonizer）
+
+{2}{G}{G}　Creature — Insect Druid　4/4
+
+```
+Landfall — Whenever a land you control enters, double the power of target creature you control until end of turn.
+Warp {2}{G} (You may cast this card from your hand for its warp cost. Exile this creature at the beginning of the next end step, then you may cast it from exile on a later turn.)
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/eoe/200/mightform-harmonizer
 
 ## ミレックス（Mirrex）
 
@@ -2062,6 +2374,18 @@ Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8;list:soulfl
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/one/254/mirrex
 
+## 湧霧の村（Mistrise Village）
+
+　Land
+
+```
+This land enters tapped unless you control a Mountain or a Forest.
+{T}: Add {U}.
+{U}, {T}: The next spell you cast this turn can't be countered.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:standard_4c_control　https://scryfall.com/card/tdm/261/mistrise-village
+
 ## 溶鉄の崩壊（Molten Collapse）
 
 {B}{R}　Sorcery
@@ -2073,6 +2397,29 @@ Choose one. If you descended this turn, you may choose both instead. (You descen
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0　https://scryfall.com/card/lci/234/molten-collapse
+
+## 融解コアの巨匠（Molten-Core Maestro）
+
+{1}{R}　Creature — Goblin Bard　2/2
+
+```
+Menace
+Opus — Whenever you cast an instant or sorcery spell, put a +1/+1 counter on this creature. If five or more mana was spent to cast that spell, add an amount of {R} equal to this creature's power.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/sos/125/molten-core-maestro
+
+## 空飛ぶ友だち、モモ（Momo, Friendly Flier）
+
+{W}　Legendary Creature — Lemur Bat Ally　1/1
+
+```
+Flying
+The first non-Lemur creature spell with flying you cast during each of your turns costs {1} less to cast.
+Whenever another creature you control with flying enters, Momo gets +1/+1 until end of turn.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/tla/29/momo-friendly-flier
 
 ## 僧院の速槍（Monastery Swiftspear）
 
@@ -2131,6 +2478,18 @@ Infusion — At the beginning of your end step, if you gained life this turn, re
 
 Pioneer: legal / Arena収録: yes　出どころ: list:sos_candidates　https://scryfall.com/card/sos/91/moseo-veins-new-dean
 
+## 苔生まれのハイドラ（Mossborn Hydra）
+
+{2}{G}　Creature — Elemental Hydra　0/0
+
+```
+Trample (This creature can deal excess combat damage to the player or planeswalker it's attacking.)
+This creature enters with a +1/+1 counter on it.
+Landfall — Whenever a land you control enters, double the number of +1/+1 counters on this creature.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/fdn/107/mossborn-hydra
+
 ## モックス・アンバー（Mox Amber）
 
 {0}　Legendary Artifact
@@ -2160,7 +2519,7 @@ As this land enters, choose a basic land type. Then you may pay 2 life. If you d
 This land is the chosen type.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/spm/180/multiversal-passage
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:soulflayer_v8_pool;list:standard_4c_control　https://scryfall.com/card/spm/180/multiversal-passage
 
 ## 変わり谷（Mutavault）
 
@@ -2171,7 +2530,7 @@ Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　http
 {1}: This land becomes a 2/2 creature with all creature types until end of turn. It's still a land.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12;list:referenced;list:soulflayer_v8_pool　https://scryfall.com/card/trc/542/mutavault
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12;list:referenced;list:soulflayer_v8_pool　https://scryfall.com/card/clb/903/mutavault
 
 ## 神秘の論争（Mystical Dispute）
 
@@ -2192,7 +2551,7 @@ Pioneer: legal / Arena収録: yes　出どころ: list:izzet_phoenix;list:refere
 Counter target noncreature spell.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:referenced　https://scryfall.com/card/trc/439/negate
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:referenced;list:standard_4c_control　https://scryfall.com/card/tmt/47/negate
 
 ## 夜帷の捕食者（Nightveil Predator）
 
@@ -2204,6 +2563,28 @@ Hexproof (This creature can't be the target of spells or abilities your opponent
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/rvr/206/nightveil-predator
+
+## 喝破（No More Lies）
+
+{W}{U}　Instant
+
+```
+Counter target spell unless its controller pays {3}. If that spell is countered this way, exile it instead of putting it into its owner's graveyard.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:meta_2026-12_standard;list:standard_4c_control　https://scryfall.com/card/mkm/221/no-more-lies
+
+## 新星のヘルカイト（Nova Hellkite）
+
+{3}{R}{R}　Creature — Dragon　4/5
+
+```
+Flying, haste
+When this creature enters, it deals 1 damage to target creature an opponent controls.
+Warp {2}{R} (You may cast this card from your hand for its warp cost. Exile this creature at the beginning of the next end step, then you may cast it from exile on a later turn.)
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:standard_4c_control　https://scryfall.com/card/eoe/148/nova-hellkite
 
 ## タコの型（Octopus Form）
 
@@ -2261,6 +2642,26 @@ Flashback {1}{U} (You may cast this card from your graveyard for its flashback c
 
 Pioneer: legal / Arena収録: yes　出どころ: deck:soulflayer_v8;list:referenced;list:soulflayer_v6;list:soulflayer_v8　https://scryfall.com/card/dsc/122/otherworldly-gaze
 
+## ウロボロイド（Ouroboroid）
+
+{2}{G}{G}　Creature — Plant Wurm　1/3
+
+```
+At the beginning of combat on your turn, put X +1/+1 counters on each creature you control, where X is this creature's power.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/eoe/201/ouroboroid
+
+## 極悪非道の盗人（Outrageous Robbery）
+
+{X}{B}{B}　Instant
+
+```
+Target opponent exiles the top X cards of their library face down. You may look at and play those cards for as long as they remain exiled. If you cast a spell this way, you may spend mana as though it were mana of any type to cast it.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:standard_4c_control　https://scryfall.com/card/mkm/97/outrageous-robbery
+
 ## 草むした墓（Overgrown Tomb）
 
 　Land — Swamp Forest
@@ -2306,6 +2707,18 @@ Crew 4 (Tap any number of creatures you control with total power 4 or more: This
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents;list:soulflayer_v8_pool　https://scryfall.com/card/nec/87/parhelion-ii
 
+## 脚当ての補充兵（Pawpatch Recruit）
+
+{G}　Creature — Rabbit Warrior　2/1
+
+```
+Offspring {2} (You may pay an additional {2} as you cast this spell. If you do, when this creature enters, create a 1/1 token copy of it.)
+Trample
+Whenever a creature you control becomes the target of a spell or ability an opponent controls, put a +1/+1 counter on target creature you control other than that creature.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/blb/187/pawpatch-recruit
+
 ## 害獣駆除（Pest Control）
 
 {W}{B}　Sorcery
@@ -2315,7 +2728,7 @@ Destroy all nonland permanents with mana value 1 or less.
 Cycling {2} ({2}, Discard this card: Draw a card.)
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/trc/477/pest-control
+Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/big/22/pest-control
 
 ## 毒を選べ（Pick Your Poison）
 
@@ -2364,6 +2777,16 @@ Activated abilities of sources with the chosen name can't be activated unless th
 
 Pioneer: legal / Arena収録: yes　出どころ: list:referenced　https://scryfall.com/card/2x2/312/pithing-needle
 
+## 平地（Plains）
+
+　Basic Land — Plains
+
+```
+({T}: Add {W}.)
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0　https://scryfall.com/card/mdd/292/plains
+
 ## 驕慢な戦闘魔道士（Pompous Battlemage // Improvised Act）
 
 {R} // {R}　Creature — Goblin Sorcerer // Sorcery　1/1
@@ -2399,6 +2822,17 @@ Whenever this creature attacks, each opponent loses 1 life and you gain 1 life.
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:sos_candidates　https://scryfall.com/card/sos/93/postmortem-professor
+
+## 練習を積んだ攻撃（Practiced Offense）
+
+{2}{W}　Sorcery
+
+```
+Put a +1/+1 counter on each creature target player controls. Target creature gains your choice of double strike or lifelink until end of turn.
+Flashback {1}{W} (You may cast this card from your graveyard for its flashback cost. Then exile it.)
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/sos/25/practiced-offense
 
 ## 原初の魔女跡追い（Primal Witchstalker）
 
@@ -2528,7 +2962,7 @@ As long as you have one or fewer cards in hand, if you would draw one or more ca
 Warp {1}{U}
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0　https://scryfall.com/card/eoe/72/quantum-riddler
+Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;list:meta_2026-12_standard　https://scryfall.com/card/eoe/72/quantum-riddler
 
 ## 客員講師、ラル・ザレック（Ral Zarek, Guest Lecturer）
 
@@ -2553,6 +2987,17 @@ Whenever Raph & Mikey attack, reveal cards from the top of your library until yo
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-10;list:soulflayer_v8_pool　https://scryfall.com/card/tmt/167/raph-&-mikey-troublemakers
+
+## 剃刀族の棘頭（Razorkin Needlehead）
+
+{R}{R}　Creature — Human Assassin　2/2
+
+```
+This creature has first strike during your turn.
+Whenever an opponent draws a card, this creature deals 1 damage to them.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:standard_4c_control　https://scryfall.com/card/dsk/153/razorkin-needlehead
 
 ## 無謀な怒り（Reckless Rage）
 
@@ -2656,6 +3101,28 @@ Whenever a source deals damage to Rona, that source's controller exiles a card f
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/mom/75/rona-herald-of-invasion-rona-tolarian-obliterator
 
+## 聖なる鋳造所（Sacred Foundry）
+
+　Land — Mountain Plains
+
+```
+({T}: Add {R} or {W}.)
+As this land enters, you may pay 2 life. If you don't, it enters tapped.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:standard_4c_control　https://scryfall.com/card/trk/295/sacred-foundry
+
+## 大空の賢人（Sage of the Skies）
+
+{2}{W}　Creature — Human Monk　2/3
+
+```
+When you cast this spell, if you've cast another spell this turn, copy this spell. (The copy becomes a token.)
+Flying, lifelink
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/tdm/22/sage-of-the-skies
+
 ## 吸塩鬼（Salt Vampire）
 
 {1}{B}　Creature — Vampire Shapeshifter　2/2
@@ -2688,7 +3155,7 @@ Pioneer: legal / Arena収録: yes　出どころ: deck:soulflayer_v8;list:soulfl
 When this creature enters, reveal the top four cards of your library. You may put a land card from among them into your hand. Put the rest into your graveyard.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/trc/469/satyr-wayfinder
+Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/eoc/106/satyr-wayfinder
 
 ## 風景の変容（Scapeshift）
 
@@ -2767,6 +3234,16 @@ This land enters tapped unless you control two or fewer other lands.
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v6　https://scryfall.com/card/one/258/seachrome-coast
 
+## 焼きつけ（Sear）
+
+{1}{R}　Instant
+
+```
+Sear deals 4 damage to target creature or planeswalker.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:standard_4c_control　https://scryfall.com/card/ecl/154/sear
+
 ## 歴戦の冷術士（Seasoned Cryomancer）
 
 {1}{U}{U}　Creature — Human Wizard　2/2
@@ -2809,6 +3286,17 @@ Whenever this creature enters or attacks, create a Map token. (It's an artifact 
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:referenced　https://scryfall.com/card/lci/211/sentinel-of-the-nameless-city
+
+## 砕かれた聖域（Shattered Sanctum）
+
+　Land
+
+```
+This land enters tapped unless you control two or more other lands.
+{T}: Add {W} or {B}.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:standard_4c_control　https://scryfall.com/card/sos/260/shattered-sanctum
 
 ## 黙示録、シェオルドレッド（Sheoldred, the Apocalypse）
 
@@ -2921,7 +3409,7 @@ Whenever you cast a noncreature spell, this creature gets +2/+0 until end of tur
 Plot {1}{R} (You may pay {1}{R} and exile this card from your hand. Cast it as a sorcery on a later turn without paying its mana cost. Plot only as a sorcery.)
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/otj/146/slickshot-show-off
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard;list:soulflayer_v8_pool　https://scryfall.com/card/otj/146/slickshot-show-off
 
 ## 救う価値あり（Something Worth Saving）
 
@@ -2989,6 +3477,16 @@ Counter target noncreature spell unless its controller pays {2}.
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/dft/64/spell-pierce
 
+## 呪文嵌め（Spell Snare）
+
+{U}　Instant
+
+```
+Counter target spell with mana value 2.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:standard_4c_control　https://scryfall.com/card/ecl/71/spell-snare
+
 ## 洞窟探検（Spelunking）
 
 {2}{G}　Enchantment
@@ -3022,7 +3520,29 @@ This land enters tapped unless you control two or fewer other lands.
 {T}: Add {U} or {R}.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:referenced　https://scryfall.com/card/otj/270/spirebluff-canal
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard;list:referenced　https://scryfall.com/card/otj/270/spirebluff-canal
+
+## バネ葉の太鼓（Springleaf Drum）
+
+{1}　Artifact
+
+```
+{T}, Tap an untapped creature you control: Add one mana of any color.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/ecl/260/springleaf-drum
+
+## 星原の番人（Starfield Shepherd）
+
+{3}{W}{W}　Creature — Angel　3/2
+
+```
+Flying
+When this creature enters, search your library for a basic Plains card or a creature card with mana value 1 or less, reveal it, put it into your hand, then shuffle.
+Warp {1}{W} (You may cast this card from your hand for its warp cost. Exile this creature at the beginning of the next end step, then you may cast it from exile on a later turn.)
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/eoe/37/starfield-shepherd
 
 ## 始まりの町（Starting Town）
 
@@ -3045,7 +3565,18 @@ Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;d
 As this land enters, you may pay 2 life. If you don't, it enters tapped.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0　https://scryfall.com/card/trk/298/steam-vents
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;deck:archfiend_alteration_v0;list:standard_4c_control　https://scryfall.com/card/trk/298/steam-vents
+
+## 蒸気核の学者（Steamcore Scholar）
+
+{2}{U}　Creature — Weird Detective　2/2
+
+```
+Flying, vigilance
+When this creature enters, draw two cards. Then discard two cards unless you discard an instant or sorcery card or a creature card with flying.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/mkm/71/steamcore-scholar
 
 ## 抉り穿つ言葉（Stinging Vitriol）
 
@@ -3066,6 +3597,27 @@ When this creature enters or dies, mill three cards. (Put the top three cards of
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents;list:soulflayer_v8　https://scryfall.com/card/tdc/196/stitchers-supplier
+
+## 食糧補充（Stock Up）
+
+{2}{U}　Sorcery
+
+```
+Look at the top five cards of your library. Put two of them into your hand and the rest on the bottom of your library in any order.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:standard_4c_control　https://scryfall.com/card/dft/67/stock-up
+
+## 嵐削りの海岸（Stormcarved Coast）
+
+　Land
+
+```
+This land enters tapped unless you control two or more other lands.
+{T}: Add {U} or {R}.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:standard_4c_control　https://scryfall.com/card/sos/263/stormcarved-coast
 
 ## 嵐追いの才能（Stormchaser's Talent）
 
@@ -3090,7 +3642,7 @@ Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryf
 Target opponent exiles a creature they control and their graveyard.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: deck:soulflayer_v8;list:soulflayer_v8　https://scryfall.com/card/tdm/94/strategic-betrayal
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;deck:soulflayer_v8;list:soulflayer_v8;list:standard_4c_control　https://scryfall.com/card/tdm/94/strategic-betrayal
 
 ## 縞カワヘビ（Striped Riverwinder）
 
@@ -3139,6 +3691,40 @@ Flying
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/fin/1/summon:-bahamut
 
+## サンビロウの境界（Sunbillow Verge）
+
+　Land
+
+```
+{T}: Add {W}.
+{T}: Add {R}. Activate only if you control a Mountain or a Plains.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:standard_4c_control　https://scryfall.com/card/dft/264/sunbillow-verge
+
+## 刻み群れ（Sunderflock）
+
+{7}{U}{U}　Creature — Elemental　5/5
+
+```
+This spell costs {X} less to cast, where X is the greatest mana value among Elementals you control.
+Flying
+When this creature enters, if you cast it, return all non-Elemental creatures to their owners' hands.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/ecl/74/sunderflock
+
+## 日没の道（Sundown Pass）
+
+　Land
+
+```
+This land enters tapped unless you control two or more other lands.
+{T}: Add {R} or {W}.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:standard_4c_control　https://scryfall.com/card/sos/264/sundown-pass
+
 ## 沈んだ城塞（Sunken Citadel）
 
 　Land — Cave
@@ -3161,7 +3747,7 @@ Damage can't be prevented.
 When this creature enters, it deals damage to each player equal to the number of nonbasic lands that player controls.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/blb/155/sunspine-lynx
+Pioneer: legal / Arena収録: yes　出どころ: list:opponents;list:standard_4c_control　https://scryfall.com/card/blb/155/sunspine-lynx
 
 ## スーペリア・スパイダーマン（Superior Spider-Man）
 
@@ -3182,7 +3768,19 @@ This spell can't be countered.
 Destroy all creatures.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:referenced;list:soulflayer_v6　https://scryfall.com/card/trc/480/supreme-verdict
+Pioneer: legal / Arena収録: yes　出どころ: list:referenced;list:soulflayer_v6　https://scryfall.com/card/clu/211/supreme-verdict
+
+## 神出鬼没の狩人、スーラク（Surrak, Elusive Hunter）
+
+{2}{G}　Legendary Creature — Human Warrior　4/3
+
+```
+This spell can't be countered.
+Trample
+Whenever a creature you control or a creature spell you control becomes the target of a spell or ability an opponent controls, draw a card.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:standard_4c_control　https://scryfall.com/card/tdm/161/surrak-elusive-hunter
 
 ## 調査用メカン（Survey Mechan）
 
@@ -3216,7 +3814,7 @@ When this artifact enters, mill a card. You may play that card this turn. (To mi
 {T}: Add {R}{R}. Spend this mana only to cast instant and sorcery spells.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-10;list:meta_2026-12　https://scryfall.com/card/sos/132/tablet-of-discovery
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:meta_2026-10;list:meta_2026-12;list:meta_2026-12_standard;list:standard_4c_control　https://scryfall.com/card/sos/132/tablet-of-discovery
 
 ## 染みついた耽溺（Tainted Indulgence）
 
@@ -3280,7 +3878,7 @@ Pioneer: legal / Arena収録: yes　出どころ: list:referenced　https://scry
 Destroy target creature or planeswalker that's blue or red. You gain 1 life.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/fra/68/terminal-criticism
+Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool;list:standard_4c_control　https://scryfall.com/card/fra/68/terminal-criticism
 
 ## 祖神の使徒、テシャール（Teshar, Ancestor's Apostle）
 
@@ -3303,7 +3901,7 @@ Choose one —
 • Obliterate the Transwarp Network — Destroy target artifact or enchantment with mana value 3 or less.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/trk/220/test-of-courage
+Pioneer: legal / Arena収録: yes　出どころ: deck:soulflayer_v8;list:soulflayer_v8_pool　https://scryfall.com/card/trk/220/test-of-courage
 
 ## スレイベンの守護者、サリア（Thalia, Guardian of Thraben）
 
@@ -3367,6 +3965,19 @@ Whenever a creature an opponent controls dies, you gain 1 life.
 
 Pioneer: legal / Arena収録: yes　出どころ: list:opponents　https://scryfall.com/card/inr/122/the-meathook-massacre
 
+## 魔の宇宙病（The Naked Time）
+
+{1}{R}　Enchantment — Saga
+
+```
+(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
+I — Search your library for a basic Mountain card, put it onto the battlefield tapped, then shuffle.
+II — Whenever a creature you control enters this turn, put a +1/+1 counter on it and it gains haste until end of turn.
+III — Sacrifice a land.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:standard_4c_control　https://scryfall.com/card/trk/159/the-naked-time
+
 ## サックビル＝バギンズ一家（The Sackville-Bagginses）
 
 {1}{B}　Legendary Creature — Halfling Citizen　2/2
@@ -3376,7 +3987,7 @@ When The Sackville-Bagginses enter, you may sacrifice another creature or artifa
 Whenever you sacrifice a token, target opponent loses 1 life.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-10　https://scryfall.com/card/hob/83/the-sackville-bagginses
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-10;list:meta_2026-12_standard　https://scryfall.com/card/hob/83/the-sackville-bagginses
 
 ## 放浪皇（The Wandering Emperor）
 
@@ -3463,7 +4074,7 @@ When Thor enters, exile target Equipment, instant, or sorcery card from your gra
 Whenever you cast a noncreature spell, Thor deals damage equal to that spell's mana value to any target.
 ```
 
-Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12　https://scryfall.com/card/msh/156/thor-god-of-thunder
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:meta_2026-12;list:standard_4c_control　https://scryfall.com/card/msh/156/thor-god-of-thunder
 
 ## 思考囲い（Thoughtseize）
 
@@ -3488,6 +4099,16 @@ Cycling {2} ({2}, Discard this card: Draw a card.)
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/dft/225/thundering-broodwagon
 
+## 力を一つに（Together as One）
+
+{6}　Sorcery
+
+```
+Converge — Target player draws X cards, Together as One deals X damage to any target, and you gain X life, where X is the number of colors of mana spent to cast this spell.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:standard_4c_control　https://scryfall.com/card/sos/4/together-as-one
+
 ## 秘本掃き（Tome Scour）
 
 {U}　Sorcery
@@ -3497,6 +4118,18 @@ Target player mills five cards.
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/m14/75/tome-scour
+
+## 塔の点火（Torch the Tower）
+
+{R}　Instant
+
+```
+Bargain (You may sacrifice an artifact, enchantment, or token as you cast this spell.)
+Torch the Tower deals 2 damage to target creature or planeswalker. If this spell was bargained, instead it deals 3 damage to that permanent and you scry 1.
+If a permanent dealt damage by Torch the Tower would die this turn, exile it instead.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:meta_2026-12_standard　https://scryfall.com/card/woe/153/torch-the-tower
 
 ## トーモッドの墓所（Tormod's Crypt）
 
@@ -3561,6 +4194,17 @@ Whenever one or more other creatures you control enter, if they entered or were 
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: list:soulflayer_v8_pool　https://scryfall.com/card/ecl/122/twilight-diviner
+
+## 対なす幻視（Twinned Vision）
+
+{1}{U/R}　Instant
+
+```
+Draw a card. If this spell wasn't cast from your hand, draw two cards instead.
+Flashback—{1}{U/R}{U/R}, Discard a card. (You may cast this card from your graveyard for its flashback cost. Then exile it.)
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: deck:4c_control_standard_v0;list:standard_4c_control　https://scryfall.com/card/fra/157/twinned-vision
 
 ## ウルダロス・セオリクス（Uldaros Theorix）
 
@@ -3791,6 +4435,17 @@ As this land enters, you may pay 2 life. If you don't, it enters tapped.
 ```
 
 Pioneer: legal / Arena収録: yes　出どころ: deck:archfiend_alteration_v0;deck:soulflayer_v8;list:soulflayer_v6;list:soulflayer_v8　https://scryfall.com/card/trk/306/watery-grave
+
+## 我らは断じて許さぬ！（We Say Thee Nay!）
+
+{1}{U}　Instant — Arcane
+
+```
+Teamwork 2 (As an additional cost to cast this spell, you may tap any number of creatures you control with total power 2 or more.)
+Counter target spell unless its controller pays {2}. Counter that spell unless its controller pays {4} instead if this spell was cast using teamwork.
+```
+
+Pioneer: legal / Arena収録: yes　出どころ: list:standard_4c_control　https://scryfall.com/card/msh/82/we-say-thee-nay!
 
 ## 野茂み歩き（Wildgrowth Walker）
 
